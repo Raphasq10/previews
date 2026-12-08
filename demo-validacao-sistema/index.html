@@ -1,0 +1,719 @@
+
+
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oliveira &amp; Mendes Advocacia — Blindagem Jurídica e Trabalhista para Empresas que Não Podem Errar</title>
+  <meta name="description" content="Atuação ágil em contratos, defesa trabalhista preventiva e reestruturação societária em Foz do Iguaçu, com atendimento direto pelos sócios." />
+  <meta property="og:title" content="Oliveira &amp; Mendes Advocacia | Advocacia Empresarial" />
+  <meta property="og:description" content="Atuação ágil em contratos, defesa trabalhista preventiva e reestruturação societária em Foz do Iguaçu, com atendimento direto pelos sócios." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant%20Garamond:wght@500;600;700&family=Plus%20Jakarta%20Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['"Cormorant Garamond"', 'serif'],
+            body: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --bg-primary: #0B132B;
+      --bg-secondary: #101A36;
+      --surface: #162347;
+      --accent: #C9A25F;
+      --accent-hover: #D9B679;
+      --accent-contrast: #0B132B;
+      --text-primary: #F8FAFC;
+      --text-muted: #94A3B8;
+      --border-subtle: #24345C;
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+    }
+
+    h1, h2, h3, .font-heading {
+      font-family: "Cormorant Garamond", Georgia, serif;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .spotlight-card {
+      position: relative;
+      background-color: var(--surface);
+      border: 1px solid var(--border-subtle);
+      overflow: hidden;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .spotlight-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(
+        480px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+        color-mix(in srgb, var(--accent) 16%, transparent),
+        transparent 45%
+      );
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .spotlight-card:hover::before {
+      opacity: 1;
+    }
+
+    .spotlight-card:hover {
+      border-color: color-mix(in srgb, var(--accent) 55%, var(--border-subtle));
+      transform: translateY(-2px);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[var(--accent)] selection:text-[var(--accent-contrast)] pb-20 md:pb-0">
+
+  
+<header class="sticky top-0 z-40 border-b backdrop-blur-md" style="background-color: color-mix(in srgb, var(--bg-primary) 88%, transparent); border-color: var(--border-subtle);">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+    <a href="#" class="flex items-center gap-3 min-w-0">
+      <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg font-heading text-lg font-bold tracking-tight"
+            style="background-color: var(--accent); color: var(--accent-contrast);">
+        OM
+      </span>
+      <div class="truncate">
+        <span class="block font-semibold text-sm sm:text-base truncate">Oliveira &amp; Mendes Advocacia</span>
+        <span class="block text-xs truncate" style="color: var(--text-muted);">Advocacia Empresarial • Foz do Iguaçu/PR</span>
+      </div>
+    </a>
+
+    <nav class="hidden md:flex items-center gap-6 text-sm font-medium" style="color: var(--text-muted);">
+      <a href="#servicos" class="hover:text-[var(--text-primary)] transition-colors">Especialidades</a>
+      <a href="#sobre" class="hover:text-[var(--text-primary)] transition-colors">Sobre</a>
+      <a href="#avaliacoes" class="hover:text-[var(--text-primary)] transition-colors">Avaliações</a>
+      <a href="#faq" class="hover:text-[var(--text-primary)] transition-colors">Dúvidas</a>
+    </nav>
+
+    <a href="https://wa.me/5545999990000?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Oliveira%20%26%20Mendes%20e%20gostaria%20de%20agendar%20uma%20an%C3%A1lise%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer"
+       class="inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold transition-colors shrink-0"
+       style="background-color: var(--accent); color: var(--accent-contrast);">
+      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+      <span class="hidden sm:inline">Atendimento</span>
+      <span class="sm:hidden">WhatsApp</span>
+    </a>
+  </div>
+</header>
+  <main>
+    
+<section class="relative pt-12 pb-16 sm:pt-20 sm:pb-24">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+      <div class="lg:col-span-7">
+        <div class="inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-xs font-medium mb-6"
+             style="background-color: var(--surface); border-color: var(--border-subtle); color: var(--accent);">
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg>
+          <span>4.9★ no Google Maps • 47 clientes avaliados</span>
+        </div>
+        <h1 class="text-4xl sm:text-5xl lg:text-[3.4rem] font-bold tracking-tight leading-[1.08] mb-5">
+          Blindagem Jurídica e Trabalhista para Empresas que Não Podem Errar
+        </h1>
+        <p class="text-base sm:text-lg leading-relaxed mb-8 max-w-xl" style="color: var(--text-muted);">
+          Atuação ágil em contratos, defesa trabalhista preventiva e reestruturação societária em Foz do Iguaçu, com atendimento direto pelos sócios.
+        </p>
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 mb-8">
+          <a href="https://wa.me/5545999990000?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Oliveira%20%26%20Mendes%20e%20gostaria%20de%20agendar%20uma%20an%C3%A1lise%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-2.5 rounded-xl px-6 py-3.5 text-base font-semibold shadow-lg transition-opacity hover:opacity-95"
+             style="background-color: var(--accent); color: var(--accent-contrast);">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+            <span>Agendar Análise pelo WhatsApp</span>
+          </a>
+          <a href="#servicos"
+             class="inline-flex items-center justify-center gap-2 rounded-xl border px-6 py-3.5 text-base font-medium transition-colors"
+             style="border-color: var(--border-subtle); background-color: var(--surface);">
+            <span>Ver Áreas de Atuação</span>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+        
+        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm" style="color: var(--text-muted);">
+          
+          <li class="flex items-start gap-2">
+            <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span>Resposta inicial em até 15 minutos no WhatsApp</span>
+          </li>
+          
+          <li class="flex items-start gap-2">
+            <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span>Atendimento presencial em Foz do Iguaçu ou por vídeo</span>
+          </li>
+          
+          <li class="flex items-start gap-2">
+            <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span>Contratos revisados com foco em redução de passivo</span>
+          </li>
+          
+          <li class="flex items-start gap-2">
+            <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span>Transparência total em honorários e etapas</span>
+          </li>
+          
+        </ul>
+        
+      </div>
+
+      <div class="lg:col-span-5">
+        <div class="rounded-2xl border p-6 sm:p-7 shadow-xl" style="background-color: var(--surface); border-color: var(--border-subtle);">
+          
+          <div class="rounded-xl p-6 mb-5 border" style="background-color: var(--bg-secondary); border-color: var(--border-subtle);">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-semibold uppercase tracking-wider" style="color: var(--accent);">Reputação Local</span>
+              <span class="inline-flex items-center gap-1 text-sm font-bold" style="color: var(--accent);">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg> 4.9
+              </span>
+            </div>
+            <p class="font-heading text-2xl font-bold mb-2">Oliveira &amp; Mendes Advocacia</p>
+            <p class="text-sm leading-relaxed" style="color: var(--text-muted);">Especialistas em Direito Empresarial, Contratos e Defesa Trabalhista Preventiva.</p>
+          </div>
+          
+
+          <div class="space-y-3 text-sm">
+            
+            <div class="flex items-start gap-2.5" style="color: var(--text-muted);">
+              <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+              <span>Av. Brasil, 1250 — Centro, Foz do Iguaçu/PR</span>
+            </div>
+            
+            <div class="flex items-center gap-2.5" style="color: var(--text-muted);">
+              <span class="shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+              <span>Seg a Sex, 08h30 às 18h00</span>
+            </div>
+            <div class="flex items-center gap-2.5" style="color: var(--text-muted);">
+              <span class="shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+              <span>(45) 99999-0000</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+</section>
+    
+
+<section class="border-y py-6" style="background-color: var(--bg-secondary); border-color: var(--border-subtle);">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+      
+      <div class="flex items-center gap-3.5">
+        <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border"
+             style="background-color: var(--surface); border-color: var(--border-subtle); color: var(--accent);">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg>
+        </div>
+        <div class="min-w-0">
+          <p class="text-base sm:text-lg font-bold leading-tight truncate">4.9 / 5.0</p>
+          <p class="text-xs sm:text-sm truncate" style="color: var(--text-muted);">Nota verificada no Google</p>
+        </div>
+      </div>
+      
+      <div class="flex items-center gap-3.5">
+        <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border"
+             style="background-color: var(--surface); border-color: var(--border-subtle); color: var(--accent);">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg>
+        </div>
+        <div class="min-w-0">
+          <p class="text-base sm:text-lg font-bold leading-tight truncate">+12 anos</p>
+          <p class="text-xs sm:text-sm truncate" style="color: var(--text-muted);">Atuação empresarial</p>
+        </div>
+      </div>
+      
+      <div class="flex items-center gap-3.5">
+        <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border"
+             style="background-color: var(--surface); border-color: var(--border-subtle); color: var(--accent);">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+        </div>
+        <div class="min-w-0">
+          <p class="text-base sm:text-lg font-bold leading-tight truncate">100% Digital</p>
+          <p class="text-xs sm:text-sm truncate" style="color: var(--text-muted);">Acompanhamento ágil</p>
+        </div>
+      </div>
+      
+      <div class="flex items-center gap-3.5">
+        <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border"
+             style="background-color: var(--surface); border-color: var(--border-subtle); color: var(--accent);">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <div class="min-w-0">
+          <p class="text-base sm:text-lg font-bold leading-tight truncate">15 min</p>
+          <p class="text-xs sm:text-sm truncate" style="color: var(--text-muted);">Retorno no WhatsApp</p>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+    <div class="w-full overflow-hidden leading-none pointer-events-none select-none opacity-80" aria-hidden="true">
+  <div class="mx-auto max-w-6xl px-4 [&>svg]:w-full [&>svg]:h-10 sm:[&>svg]:h-14 [&>svg]:block">
+    <svg width="372" height="45" viewBox="0 0 372 45" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M182.279 44.3689C101.897 44.3689 101.897 0.729492 0.281006 0.729492H371.86C268.728 0.729492 252.045 44.3689 182.279 44.3689Z" fill="white"/>
+<path d="M173.95 16.4673L186.071 28.6315L198.192 16.4673" fill="white"/>
+<path d="M173.95 16.4673L186.071 28.6315L198.192 16.4673" stroke="black" stroke-width="4.04032" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+  </div>
+</div>
+    
+<section class="py-16 sm:py-20">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-center mb-12 max-w-2xl mx-auto">
+      Por que empresas bem-sucedidas perdem dinheiro por falta de prevenção?
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="rounded-2xl border p-6 sm:p-8" style="background-color: var(--bg-secondary); border-color: var(--border-subtle);">
+        <p class="text-xs font-semibold uppercase tracking-wider mb-3" style="color: var(--text-muted);">Cenário Comum</p>
+        <h3 class="text-xl sm:text-2xl font-bold mb-5">O que gera passivo e insegurança hoje</h3>
+        <ul class="space-y-3.5">
+          
+          <li class="flex items-start gap-3 text-sm sm:text-base" style="color: var(--text-muted);">
+            <span class="mt-1 h-2 w-2 rounded-full shrink-0 bg-rose-400/80"></span>
+            <span>Contratos genéricos copiados da internet que não protegem o caixa da empresa.</span>
+          </li>
+          
+          <li class="flex items-start gap-3 text-sm sm:text-base" style="color: var(--text-muted);">
+            <span class="mt-1 h-2 w-2 rounded-full shrink-0 bg-rose-400/80"></span>
+            <span>Demora para tirar dúvidas trabalhistas antes de uma demissão ou advertência.</span>
+          </li>
+          
+          <li class="flex items-start gap-3 text-sm sm:text-base" style="color: var(--text-muted);">
+            <span class="mt-1 h-2 w-2 rounded-full shrink-0 bg-rose-400/80"></span>
+            <span>Falta de clareza jurídica ao negociar com sócios, fornecedores ou locadores.</span>
+          </li>
+          
+        </ul>
+      </div>
+
+      <div class="rounded-2xl border p-6 sm:p-8" style="background-color: var(--surface); border-color: color-mix(in srgb, var(--accent) 45%, var(--border-subtle));">
+        <p class="text-xs font-semibold uppercase tracking-wider mb-3" style="color: var(--accent);">Nossa Entrega</p>
+        <h3 class="text-xl sm:text-2xl font-bold mb-5">Como a Oliveira &amp; Mendes atua</h3>
+        <ul class="space-y-3.5">
+          
+          <li class="flex items-start gap-3 text-sm sm:text-base">
+            <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span>Revisão estratégica de contratos sob medida para a realidade do seu setor.</span>
+          </li>
+          
+          <li class="flex items-start gap-3 text-sm sm:text-base">
+            <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span>Canal direto no WhatsApp com os advogados para decisões rápidas no dia a dia.</span>
+          </li>
+          
+          <li class="flex items-start gap-3 text-sm sm:text-base">
+            <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span>Defesa técnica firme em ações trabalhistas e prevenção contínua de riscos.</span>
+          </li>
+          
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+    
+<section id="servicos" class="py-16 sm:py-24" style="background-color: var(--bg-secondary);">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="max-w-2xl mb-12">
+      <p class="text-xs font-semibold uppercase tracking-widest mb-2" style="color: var(--accent);">Áreas de Atuação</p>
+      <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-3">Soluções jurídicas desenhadas para proteger seu patrimônio</h2>
+      
+      <p class="text-base sm:text-lg" style="color: var(--text-muted);">Escolha a frente que sua empresa precisa agora e fale diretamente com nossa equipe.</p>
+      
+    </div>
+
+    <div class="spotlight-grid grid grid-cols-1 md:grid-cols-3 gap-5">
+      
+      
+      <article class="spotlight-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between md:col-span-2">
+        <div>
+          <div class="flex items-center justify-between gap-3 mb-5">
+            <div class="flex h-11 w-11 items-center justify-center rounded-xl border"
+                 style="background-color: var(--bg-secondary); border-color: var(--border-subtle); color: var(--accent);">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg>
+            </div>
+            
+            <span class="rounded-full px-3 py-1 text-xs font-semibold border"
+                  style="border-color: var(--border-subtle); color: var(--accent);">
+              Mais procurado
+            </span>
+            
+          </div>
+          <h3 class="text-xl sm:text-2xl font-bold mb-2.5">Assessoria Trabalhista Preventiva &amp; Contenciosa</h3>
+          <p class="text-sm sm:text-base leading-relaxed mb-6" style="color: var(--text-muted);">Redução de riscos em contratações, demissões, acordos e defesa técnica completa em reclamações trabalhistas.</p>
+        </div>
+
+        <a href="https://wa.me/5545999990000?text=Ol%C3%A1%21%20Gostaria%20de%20falar%20sobre%20Assessoria%20Trabalhista%20para%20minha%20empresa." target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 text-sm font-semibold transition-opacity hover:opacity-80"
+           style="color: var(--accent);">
+          <span>Solicitar atendimento</span>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+      </article>
+      
+      
+      <article class="spotlight-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between ">
+        <div>
+          <div class="flex items-center justify-between gap-3 mb-5">
+            <div class="flex h-11 w-11 items-center justify-center rounded-xl border"
+                 style="background-color: var(--bg-secondary); border-color: var(--border-subtle); color: var(--accent);">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></svg>
+            </div>
+            
+          </div>
+          <h3 class="text-xl sm:text-2xl font-bold mb-2.5">Contratos Empresariais &amp; Societários</h3>
+          <p class="text-sm sm:text-base leading-relaxed mb-6" style="color: var(--text-muted);">Elaboração e blindagem de contratos comerciais, prestação de serviços e acordos entre sócios.</p>
+        </div>
+
+        <a href="https://wa.me/5545999990000?text=Ol%C3%A1%21%20Preciso%20de%20apoio%20com%20Contratos%20Empresariais." target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 text-sm font-semibold transition-opacity hover:opacity-80"
+           style="color: var(--accent);">
+          <span>Solicitar atendimento</span>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+      </article>
+      
+      
+      <article class="spotlight-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between ">
+        <div>
+          <div class="flex items-center justify-between gap-3 mb-5">
+            <div class="flex h-11 w-11 items-center justify-center rounded-xl border"
+                 style="background-color: var(--bg-secondary); border-color: var(--border-subtle); color: var(--accent);">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            
+          </div>
+          <h3 class="text-xl sm:text-2xl font-bold mb-2.5">Planejamento &amp; Proteção Patrimonial</h3>
+          <p class="text-sm sm:text-base leading-relaxed mb-6" style="color: var(--text-muted);">Estruturação jurídica para separar o patrimônio pessoal dos sócios dos riscos operacionais do negócio.</p>
+        </div>
+
+        <a href="https://wa.me/5545999990000?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20Prote%C3%A7%C3%A3o%20Patrimonial." target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 text-sm font-semibold transition-opacity hover:opacity-80"
+           style="color: var(--accent);">
+          <span>Solicitar atendimento</span>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+      </article>
+      
+      
+      <article class="spotlight-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between ">
+        <div>
+          <div class="flex items-center justify-between gap-3 mb-5">
+            <div class="flex h-11 w-11 items-center justify-center rounded-xl border"
+                 style="background-color: var(--bg-secondary); border-color: var(--border-subtle); color: var(--accent);">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+            </div>
+            
+          </div>
+          <h3 class="text-xl sm:text-2xl font-bold mb-2.5">Recuperação de Crédito Empresarial</h3>
+          <p class="text-sm sm:text-base leading-relaxed mb-6" style="color: var(--text-muted);">Cobrança extrajudicial e judicial ágil para reduzir inadimplência e preservar o fluxo de caixa.</p>
+        </div>
+
+        <a href="https://wa.me/5545999990000?text=Ol%C3%A1%21%20Gostaria%20de%20conversar%20sobre%20Recupera%C3%A7%C3%A3o%20de%20Cr%C3%A9dito." target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 text-sm font-semibold transition-opacity hover:opacity-80"
+           style="color: var(--accent);">
+          <span>Solicitar atendimento</span>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+      </article>
+      
+    </div>
+  </div>
+</section>
+    <div class="w-full overflow-hidden leading-none pointer-events-none select-none opacity-80" aria-hidden="true">
+  <div class="mx-auto max-w-6xl px-4 [&>svg]:w-full [&>svg]:h-10 sm:[&>svg]:h-14 [&>svg]:block">
+    <svg width="372" height="45" viewBox="0 0 372 45" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M182.279 44.3689C101.897 44.3689 101.897 0.729492 0.281006 0.729492H371.86C268.728 0.729492 252.045 44.3689 182.279 44.3689Z" fill="white"/>
+<path d="M173.95 16.4673L186.071 28.6315L198.192 16.4673" fill="white"/>
+<path d="M173.95 16.4673L186.071 28.6315L198.192 16.4673" stroke="black" stroke-width="4.04032" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+  </div>
+</div>
+    
+<section id="sobre" class="py-16 sm:py-20">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7">
+        <p class="text-xs font-semibold uppercase tracking-widest mb-2" style="color: var(--accent);">Sobre Nós</p>
+        <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-5">Atendimento próximo, sem juridiquês e focado em resultado prático</h2>
+        <p class="text-base sm:text-lg leading-relaxed mb-6" style="color: var(--text-muted);">A Oliveira &amp; Mendes nasceu com a proposta de oferecer às empresas de Foz do Iguaçu e região um jurídico ágil, acessível pelo WhatsApp e alinhado às decisões reais de negócio — sem burocracia nem demora.</p>
+        
+        <ul class="space-y-3">
+          
+          <li class="flex items-start gap-3 text-sm sm:text-base">
+            <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></span>
+            <span>Atendimento direto com os sócios responsáveis pela estratégia</span>
+          </li>
+          
+          <li class="flex items-start gap-3 text-sm sm:text-base">
+            <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></span>
+            <span>Relatórios objetivos de andamento processual e prevenção</span>
+          </li>
+          
+          <li class="flex items-start gap-3 text-sm sm:text-base">
+            <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></span>
+            <span>Atuação presencial em Foz do Iguaçu e online em todo o Paraná</span>
+          </li>
+          
+        </ul>
+        
+      </div>
+
+      <div class="lg:col-span-5">
+        <div class="rounded-2xl border p-7" style="background-color: var(--surface); border-color: var(--border-subtle);">
+          
+          <div class="flex items-center gap-3 mb-4">
+            <div class="flex h-12 w-12 items-center justify-center rounded-xl"
+                 style="background-color: var(--bg-secondary); color: var(--accent);">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div>
+              <p class="font-bold text-lg">Oliveira &amp; Mendes Advocacia</p>
+              <p class="text-xs" style="color: var(--text-muted);">Foz do Iguaçu/PR</p>
+            </div>
+          </div>
+          <p class="text-sm leading-relaxed mb-5" style="color: var(--text-muted);">
+            Atendimento próximo, transparente e focado em resolver o que realmente importa para você com agilidade.
+          </p>
+          <a href="https://wa.me/5545999990000?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Oliveira%20%26%20Mendes%20e%20gostaria%20de%20agendar%20uma%20an%C3%A1lise%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer"
+             class="inline-flex w-full items-center justify-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold"
+             style="background-color: var(--accent); color: var(--accent-contrast);">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+            <span>Conversar com a equipe</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+    
+<section id="avaliacoes" class="py-16 sm:py-20" style="background-color: var(--bg-secondary);">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+      <div>
+        <div class="inline-flex items-center gap-1.5 text-sm font-semibold mb-2" style="color: var(--accent);">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg>
+          <span>Nota 4.9 no Google (47 avaliações)</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">O que empresários dizem sobre nosso atendimento</h2>
+      </div>
+      
+      <a href="./avaliar/" class="inline-flex items-center gap-2 text-sm font-semibold hover:underline shrink-0" style="color: var(--accent);">
+        <span>Já é cliente? Avalie nosso atendimento</span>
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </a>
+      
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+      
+      <article class="rounded-2xl border p-6 flex flex-col justify-between" style="background-color: var(--surface); border-color: var(--border-subtle);">
+        <div>
+          <div class="flex items-center gap-1 mb-3" style="color: var(--accent);">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg>
+          </div>
+          <p class="text-sm sm:text-base leading-relaxed mb-5" style="color: var(--text-primary);">"Organizaram todos os contratos da nossa transportadora em menos de duas semanas. Atendimento muito claro e rápido."</p>
+        </div>
+        <div class="pt-4 border-t text-xs" style="border-color: var(--border-subtle);">
+          <p class="font-semibold text-sm">Carlos Eduardo M.</p>
+          <p style="color: var(--text-muted);">Empresário • Setor de Logística</p>
+        </div>
+      </article>
+      
+      <article class="rounded-2xl border p-6 flex flex-col justify-between" style="background-color: var(--surface); border-color: var(--border-subtle);">
+        <div>
+          <div class="flex items-center gap-1 mb-3" style="color: var(--accent);">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg>
+          </div>
+          <p class="text-sm sm:text-base leading-relaxed mb-5" style="color: var(--text-primary);">"Ter um canal direto para tirar dúvidas trabalhistas antes de agir evitou dois problemas sérios no último ano."</p>
+        </div>
+        <div class="pt-4 border-t text-xs" style="border-color: var(--border-subtle);">
+          <p class="font-semibold text-sm">Fernanda R.</p>
+          <p style="color: var(--text-muted);">Diretora Clínica • Foz do Iguaçu</p>
+        </div>
+      </article>
+      
+      <article class="rounded-2xl border p-6 flex flex-col justify-between" style="background-color: var(--surface); border-color: var(--border-subtle);">
+        <div>
+          <div class="flex items-center gap-1 mb-3" style="color: var(--accent);">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg><svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg>
+          </div>
+          <p class="text-sm sm:text-base leading-relaxed mb-5" style="color: var(--text-primary);">"Transparência do início ao fim. Explicam os riscos reais sem complicar e entregam soluções práticas."</p>
+        </div>
+        <div class="pt-4 border-t text-xs" style="border-color: var(--border-subtle);">
+          <p class="font-semibold text-sm">Marcos Vinícius S.</p>
+          <p style="color: var(--text-muted);">Sócio-proprietário • Comércio</p>
+        </div>
+      </article>
+      
+    </div>
+  </div>
+</section>
+    
+
+<section id="faq" class="py-16 sm:py-20">
+  <div class="mx-auto max-w-3xl px-4 sm:px-6">
+    <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-center mb-10">Dúvidas Frequentes</h2>
+    <div class="space-y-3">
+      
+      <details class="group rounded-xl border p-5" style="background-color: var(--surface); border-color: var(--border-subtle);">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-base">
+          <span>Como funciona a primeira análise do meu caso?</span>
+          <span class="shrink-0 transition-transform duration-200 group-open:rotate-90" style="color: var(--accent);">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </span>
+        </summary>
+        <p class="mt-3 text-sm sm:text-base leading-relaxed" style="color: var(--text-muted);">Você clica no botão de WhatsApp, envia um breve resumo da demanda e nossa equipe agenda um atendimento rápido (presencial ou por vídeo) para mapear os riscos e próximos passos.</p>
+      </details>
+      
+      <details class="group rounded-xl border p-5" style="background-color: var(--surface); border-color: var(--border-subtle);">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-base">
+          <span>Vocês atendem apenas empresas de Foz do Iguaçu?</span>
+          <span class="shrink-0 transition-transform duration-200 group-open:rotate-90" style="color: var(--accent);">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </span>
+        </summary>
+        <p class="mt-3 text-sm sm:text-base leading-relaxed" style="color: var(--text-muted);">Nossa sede fica no Centro de Foz do Iguaçu, mas atendemos empresas de toda a região Oeste do Paraná e do Brasil por meio de processos 100% eletrônicos.</p>
+      </details>
+      
+      <details class="group rounded-xl border p-5" style="background-color: var(--surface); border-color: var(--border-subtle);">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-base">
+          <span>É possível contratar assessoria mensal preventiva?</span>
+          <span class="shrink-0 transition-transform duration-200 group-open:rotate-90" style="color: var(--accent);">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </span>
+        </summary>
+        <p class="mt-3 text-sm sm:text-base leading-relaxed" style="color: var(--text-muted);">Sim. Estruturamos planos mensais sob medida para empresas que desejam revisão contínua de contratos e suporte trabalhista preventivo.</p>
+      </details>
+      
+    </div>
+  </div>
+</section>
+
+    
+<section id="contato" class="py-16 sm:py-24" style="background-color: var(--bg-secondary);">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="rounded-3xl border p-8 sm:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center"
+         style="background-color: var(--surface); border-color: var(--border-subtle);">
+      <div class="lg:col-span-7">
+        <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-4">Proteja sua empresa antes que o problema chegue ao processo</h2>
+        <p class="text-base sm:text-lg leading-relaxed mb-7" style="color: var(--text-muted);">Fale agora com a equipe da Oliveira &amp; Mendes e receba uma orientação inicial clara sobre a melhor estratégia para o seu negócio.</p>
+        <div class="flex flex-wrap items-center gap-3.5">
+          <a href="https://wa.me/5545999990000?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Oliveira%20%26%20Mendes%20e%20gostaria%20de%20agendar%20uma%20an%C3%A1lise%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2.5 rounded-xl px-6 py-3.5 text-base font-semibold shadow-lg transition-opacity hover:opacity-95"
+             style="background-color: var(--accent); color: var(--accent-contrast);">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+            <span>Falar com Advogado no WhatsApp</span>
+          </a>
+          
+          <a href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 rounded-xl border px-5 py-3.5 text-sm font-semibold"
+             style="border-color: var(--border-subtle);">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Ver no Google Maps</span>
+          </a>
+          
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 rounded-2xl border p-6 space-y-4 text-sm" style="background-color: var(--bg-secondary); border-color: var(--border-subtle);">
+        <p class="font-bold text-base">Informações de Atendimento</p>
+        
+        <div class="flex items-start gap-3" style="color: var(--text-muted);">
+          <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <span>Av. Brasil, 1250 — Centro, Foz do Iguaçu/PR</span>
+        </div>
+        
+        <div class="flex items-center gap-3" style="color: var(--text-muted);">
+          <span class="shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+          <span>Seg a Sex, 08h30 às 18h00</span>
+        </div>
+        <div class="flex items-center gap-3" style="color: var(--text-muted);">
+          <span class="shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+          <span>(45) 99999-0000</span>
+        </div>
+        
+        <div class="flex items-center gap-3" style="color: var(--text-muted);">
+          <span class="shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></span>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="hover:underline">Instagram Oficial</a>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+</section>
+  </main>
+  <footer class="border-t py-8 text-xs sm:text-sm" style="border-color: var(--border-subtle); color: var(--text-muted);">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+    <p>© Oliveira &amp; Mendes Advocacia — Foz do Iguaçu/PR. Todos os direitos reservados.</p>
+    <div class="flex items-center gap-4">
+      
+      <a href="./avaliar/" class="hover:underline" style="color: var(--accent);">Avaliar atendimento</a>
+      
+      
+      <span class="rounded-full border px-3 py-1 text-[11px]" style="border-color: var(--border-subtle);">
+        Prévia exclusiva para Oliveira &amp; Mendes Advocacia
+      </span>
+      
+    </div>
+  </div>
+</footer>
+
+  <!-- Sticky Mobile WhatsApp CTA -->
+  <div class="fixed bottom-4 inset-x-4 z-50 md:hidden">
+    <a href="https://wa.me/5545999990000?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20Oliveira%20%26%20Mendes%20e%20gostaria%20de%20agendar%20uma%20an%C3%A1lise%20jur%C3%ADdica." target="_blank" rel="noopener noreferrer"
+       class="flex items-center justify-center gap-2.5 w-full py-3.5 px-5 rounded-xl font-semibold shadow-2xl transition-transform active:scale-[0.98]"
+       style="background-color: var(--accent); color: var(--accent-contrast);">
+      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+      <span>Agendar Análise pelo WhatsApp</span>
+    </a>
+  </div>
+
+  <script>
+    document.querySelectorAll('.spotlight-grid').forEach((grid) => {
+      grid.addEventListener('mousemove', (e) => {
+        grid.querySelectorAll('.spotlight-card').forEach((card) => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty('--mouse-x', `${e.clientX - rect.left}px`);
+          card.style.setProperty('--mouse-y', `${e.clientY - rect.top}px`);
+        });
+      });
+    });
+  </script>
+</body>
+</html>

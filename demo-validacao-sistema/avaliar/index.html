@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Avaliar Atendimento — Oliveira &amp; Mendes Advocacia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant%20Garamond:wght@600;700&family=Plus%20Jakarta%20Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --bg-primary: #0B132B;
+      --bg-secondary: #101A36;
+      --surface: #162347;
+      --accent: #C9A25F;
+      --accent-contrast: #0B132B;
+      --text-primary: #F8FAFC;
+      --text-muted: #94A3B8;
+      --border-subtle: #24345C;
+    }
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+    }
+    h1, h2 {
+      font-family: "Cormorant Garamond", Georgia, serif;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col items-center justify-center p-4 sm:p-6">
+  <main class="w-full max-w-lg rounded-3xl border p-6 sm:p-8 shadow-2xl" style="background-color: var(--surface); border-color: var(--border-subtle);">
+    <div class="text-center mb-6">
+      <div class="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-xl font-bold text-lg"
+           style="background-color: var(--accent); color: var(--accent-contrast);">
+        OM
+      </div>
+      <p class="text-xs font-semibold uppercase tracking-widest mb-1" style="color: var(--accent);">Oliveira &amp; Mendes Advocacia</p>
+      <h1 class="text-2xl sm:text-3xl font-bold">Como foi seu atendimento na Oliveira &amp; Mendes?</h1>
+      <p class="text-sm mt-2" style="color: var(--text-muted);">Sua avaliação leva menos de 15 segundos e nos ajuda a manter o padrão de excelência.</p>
+    </div>
+
+    <!-- Star Selector -->
+    <div id="star-step" class="text-center">
+      <div class="flex items-center justify-center gap-2 sm:gap-3 my-6" role="group" aria-label="Selecione de 1 a 5 estrelas">
+        
+        <button type="button"
+                data-rating="1"
+                class="star-btn p-2 rounded-xl border transition-transform hover:scale-110 active:scale-95"
+                style="border-color: var(--border-subtle); background-color: var(--bg-secondary); color: var(--text-muted);"
+                aria-label="1 estrela(s)">
+          <svg class="w-8 h-8 sm:w-9 sm:h-9" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/>
+          </svg>
+        </button>
+        
+        <button type="button"
+                data-rating="2"
+                class="star-btn p-2 rounded-xl border transition-transform hover:scale-110 active:scale-95"
+                style="border-color: var(--border-subtle); background-color: var(--bg-secondary); color: var(--text-muted);"
+                aria-label="2 estrela(s)">
+          <svg class="w-8 h-8 sm:w-9 sm:h-9" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/>
+          </svg>
+        </button>
+        
+        <button type="button"
+                data-rating="3"
+                class="star-btn p-2 rounded-xl border transition-transform hover:scale-110 active:scale-95"
+                style="border-color: var(--border-subtle); background-color: var(--bg-secondary); color: var(--text-muted);"
+                aria-label="3 estrela(s)">
+          <svg class="w-8 h-8 sm:w-9 sm:h-9" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/>
+          </svg>
+        </button>
+        
+        <button type="button"
+                data-rating="4"
+                class="star-btn p-2 rounded-xl border transition-transform hover:scale-110 active:scale-95"
+                style="border-color: var(--border-subtle); background-color: var(--bg-secondary); color: var(--text-muted);"
+                aria-label="4 estrela(s)">
+          <svg class="w-8 h-8 sm:w-9 sm:h-9" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/>
+          </svg>
+        </button>
+        
+        <button type="button"
+                data-rating="5"
+                class="star-btn p-2 rounded-xl border transition-transform hover:scale-110 active:scale-95"
+                style="border-color: var(--border-subtle); background-color: var(--bg-secondary); color: var(--text-muted);"
+                aria-label="5 estrela(s)">
+          <svg class="w-8 h-8 sm:w-9 sm:h-9" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/>
+          </svg>
+        </button>
+        
+      </div>
+      <p id="rating-label" class="text-sm font-medium min-h-[1.5rem]" style="color: var(--text-muted);">Toque em uma estrela para avaliar</p>
+    </div>
+
+    <!-- High Rating (4-5 stars) -> Google Maps -->
+    <section id="high-rating-box" class="hidden mt-6 rounded-2xl border p-5 text-center" style="background-color: var(--bg-secondary); border-color: var(--border-subtle);">
+      <h2 class="text-xl font-bold mb-2">Que ótimo saber disso!</h2>
+      <p class="text-sm mb-5" style="color: var(--text-muted);">
+        Você nos ajudaria muito compartilhando sua experiência em 1 clique no nosso perfil oficial do Google.
+      </p>
+      <a id="google-review-link"
+         href="https://www.google.com/maps"
+         target="_blank" rel="noopener noreferrer"
+         class="inline-flex w-full items-center justify-center gap-2 rounded-xl px-5 py-3.5 text-sm sm:text-base font-semibold"
+         style="background-color: var(--accent); color: var(--accent-contrast);">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg>
+        <span>Publicar minha avaliação no Google</span>
+      </a>
+      <p id="redirect-notice" class="text-xs mt-3 hidden" style="color: var(--text-muted);">
+        Redirecionando automaticamente para o Google...
+      </p>
+    </section>
+
+    <!-- Low Rating (1-3 stars) -> Private Internal Feedback -->
+    <section id="low-rating-box" class="hidden mt-6">
+      <form id="private-feedback-form" class="space-y-4">
+        <div class="rounded-xl border p-3.5 text-xs sm:text-sm" style="background-color: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-muted);">
+          Sentimos muito por não termos superado sua expectativa. Conte diretamente para nossa diretoria o que podemos melhorar:
+        </div>
+        <div>
+          <label for="fb-name" class="block text-xs font-medium mb-1">Seu nome (opcional)</label>
+          <input id="fb-name" type="text" maxlength="120"
+                 class="w-full rounded-xl border px-3.5 py-2.5 text-sm bg-transparent"
+                 style="border-color: var(--border-subtle);" placeholder="Ex: Maria Silva" />
+        </div>
+        <div>
+          <label for="fb-phone" class="block text-xs font-medium mb-1">WhatsApp para retorno (opcional)</label>
+          <input id="fb-phone" type="tel" maxlength="40"
+                 class="w-full rounded-xl border px-3.5 py-2.5 text-sm bg-transparent"
+                 style="border-color: var(--border-subtle);" placeholder="(00) 99999-9999" />
+        </div>
+        <div>
+          <label for="fb-comment" class="block text-xs font-medium mb-1">O que podemos melhorar? *</label>
+          <textarea id="fb-comment" rows="3" required maxlength="1500"
+                    class="w-full rounded-xl border px-3.5 py-2.5 text-sm bg-transparent"
+                    style="border-color: var(--border-subtle);" placeholder="Conte brevemente o que aconteceu..."></textarea>
+        </div>
+        <button id="fb-submit" type="submit"
+                class="w-full rounded-xl px-5 py-3 text-sm font-semibold transition-opacity hover:opacity-95"
+                style="background-color: var(--accent); color: var(--accent-contrast);">
+          Enviar feedback privado à equipe
+        </button>
+      </form>
+    </section>
+
+    <!-- Confirmation -->
+    <section id="thanks-box" class="hidden mt-6 rounded-2xl border p-6 text-center" style="background-color: var(--bg-secondary); border-color: var(--border-subtle);">
+      <div class="mx-auto mb-3 flex h-11 w-11 items-center justify-center rounded-full" style="background-color: var(--accent); color: var(--accent-contrast);">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+      </div>
+      <h2 class="text-xl font-bold mb-1">Obrigado pelo seu feedback!</h2>
+      <p class="text-sm mb-4" style="color: var(--text-muted);">Sua mensagem foi registrada internamente e nossa equipe já foi notificada.</p>
+      <a href="../" class="text-sm font-semibold hover:underline" style="color: var(--accent);">Voltar para o site</a>
+    </section>
+  </main>
+
+  <script>
+    const SLUG = "demo-validacao-sistema";
+    const GOOGLE_URL = "https://www.google.com/maps";
+    const LABELS = {
+      1: "1 estrela — Muito insatisfeito",
+      2: "2 estrelas — Abaixo do esperado",
+      3: "3 estrelas — Razoável",
+      4: "4 estrelas — Muito bom!",
+      5: "5 estrelas — Excelente!"
+    };
+
+    let selectedRating = 0;
+    const starBtns = document.querySelectorAll('.star-btn');
+    const ratingLabel = document.getElementById('rating-label');
+    const highBox = document.getElementById('high-rating-box');
+    const lowBox = document.getElementById('low-rating-box');
+    const thanksBox = document.getElementById('thanks-box');
+    const redirectNotice = document.getElementById('redirect-notice');
+
+    async function postFeedback(payload) {
+      try {
+        await fetch('/api/review-feedback', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+      } catch (_) {
+        // Fallback silencioso caso o site esteja rodando em hospedagem estática sem backend Python
+      }
+    }
+
+    starBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        selectedRating = Number(btn.dataset.rating);
+        ratingLabel.textContent = LABELS[selectedRating] || '';
+
+        starBtns.forEach((b) => {
+          const val = Number(b.dataset.rating);
+          if (val <= selectedRating) {
+            b.style.color = 'var(--accent)';
+            b.style.borderColor = 'var(--accent)';
+          } else {
+            b.style.color = 'var(--text-muted)';
+            b.style.borderColor = 'var(--border-subtle)';
+          }
+        });
+
+        thanksBox.classList.add('hidden');
+        if (selectedRating >= 4) {
+          lowBox.classList.add('hidden');
+          highBox.classList.remove('hidden');
+          postFeedback({
+            slug: SLUG,
+            rating: selectedRating,
+            routed_to: 'google_maps',
+            customer_name: '',
+            customer_phone: '',
+            private_comment: ''
+          });
+          if (GOOGLE_URL) {
+            redirectNotice.classList.remove('hidden');
+            setTimeout(() => {
+              window.open(GOOGLE_URL, '_blank', 'noopener,noreferrer');
+            }, 1800);
+          }
+        } else {
+          highBox.classList.add('hidden');
+          lowBox.classList.remove('hidden');
+        }
+      });
+    });
+
+    document.getElementById('private-feedback-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const submitBtn = document.getElementById('fb-submit');
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Enviando...';
+
+      await postFeedback({
+        slug: SLUG,
+        rating: selectedRating || 3,
+        routed_to: 'privado',
+        customer_name: document.getElementById('fb-name').value,
+        customer_phone: document.getElementById('fb-phone').value,
+        private_comment: document.getElementById('fb-comment').value
+      });
+
+      lowBox.classList.add('hidden');
+      thanksBox.classList.remove('hidden');
+    });
+  </script>
+</body>
+</html>
