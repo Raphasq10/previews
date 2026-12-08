@@ -1,0 +1,689 @@
+
+
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Santana Instalações Elétricas — Instalações Elétricas e Automação com Precisão Técnica</title>
+  <meta name="description" content="Atendimento especializado em Foz do Iguaçu/PR para projetos residenciais, prediais, painéis de comando e elétrica industrial com registro oficial CRT: 0131230" />
+  <meta property="og:title" content="Santana Instalações Elétricas | Instalações Elétricas &amp; Automação" />
+  <meta property="og:description" content="Atendimento especializado em Foz do Iguaçu/PR para projetos residenciais, prediais, painéis de comando e elétrica industrial com registro oficial CRT: 0131230" />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Plus%20Jakarta%20Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['"Sora"', 'serif'],
+            body: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --bg-primary: #111315;
+      --bg-secondary: #1A1D21;
+      --surface: #22262B;
+      --accent: #F59E0B;
+      --accent-hover: #FBBF24;
+      --accent-contrast: #111315;
+      --text-primary: #F9FAFB;
+      --text-muted: #9CA3AF;
+      --border-subtle: #32373E;
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+    }
+
+    h1, h2, h3, .font-heading {
+      font-family: "Sora", Georgia, serif;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .spotlight-card {
+      position: relative;
+      background-color: var(--surface);
+      border: 1px solid var(--border-subtle);
+      overflow: hidden;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .spotlight-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(
+        480px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+        color-mix(in srgb, var(--accent) 16%, transparent),
+        transparent 45%
+      );
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .spotlight-card:hover::before {
+      opacity: 1;
+    }
+
+    .spotlight-card:hover {
+      border-color: color-mix(in srgb, var(--accent) 55%, var(--border-subtle));
+      transform: translateY(-2px);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[var(--accent)] selection:text-[var(--accent-contrast)] pb-20 md:pb-0">
+
+  
+<header class="sticky top-0 z-40 border-b backdrop-blur-md" style="background-color: color-mix(in srgb, var(--bg-primary) 88%, transparent); border-color: var(--border-subtle);">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+    <a href="#" class="flex items-center gap-3 min-w-0">
+      <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg font-heading text-lg font-bold tracking-tight"
+            style="background-color: var(--accent); color: var(--accent-contrast);">
+        SE
+      </span>
+      <div class="truncate">
+        <span class="block font-semibold text-sm sm:text-base truncate">Santana Instalações Elétricas</span>
+        <span class="block text-xs truncate" style="color: var(--text-muted);">Instalações Elétricas &amp; Automação • Foz do Iguaçu/PR</span>
+      </div>
+    </a>
+
+    <nav class="hidden md:flex items-center gap-6 text-sm font-medium" style="color: var(--text-muted);">
+      <a href="#servicos" class="hover:text-[var(--text-primary)] transition-colors">Especialidades</a>
+      <a href="#sobre" class="hover:text-[var(--text-primary)] transition-colors">Sobre</a>
+      <a href="#avaliacoes" class="hover:text-[var(--text-primary)] transition-colors">Avaliações</a>
+      <a href="#faq" class="hover:text-[var(--text-primary)] transition-colors">Dúvidas</a>
+    </nav>
+
+    <a href="https://wa.me/5545999923876?text=Ol%C3%A1%2C%20Nathan%21%20Vi%20o%20site%20da%20Santana%20Instala%C3%A7%C3%B5es%20El%C3%A9tricas%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20em%20Foz%20do%20Igua%C3%A7u." target="_blank" rel="noopener noreferrer"
+       class="inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold transition-colors shrink-0"
+       style="background-color: var(--accent); color: var(--accent-contrast);">
+      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+      <span class="hidden sm:inline">Atendimento</span>
+      <span class="sm:hidden">WhatsApp</span>
+    </a>
+  </div>
+</header>
+  <main>
+    
+<section class="relative pt-12 pb-16 sm:pt-20 sm:pb-24">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+      <div class="lg:col-span-7">
+        <div class="inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-xs font-medium mb-6"
+             style="background-color: var(--surface); border-color: var(--border-subtle); color: var(--accent);">
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg>
+          <span>CRT: 0131230500 • Foz do Iguaçu/PR</span>
+        </div>
+        <h1 class="text-4xl sm:text-5xl lg:text-[3.4rem] font-bold tracking-tight leading-[1.08] mb-5">
+          Instalações Elétricas e Automação com Precisão Técnica
+        </h1>
+        <p class="text-base sm:text-lg leading-relaxed mb-8 max-w-xl" style="color: var(--text-muted);">
+          Atendimento especializado em Foz do Iguaçu/PR para projetos residenciais, prediais, painéis de comando e elétrica industrial com registro oficial CRT: 0131230500.
+        </p>
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 mb-8">
+          <a href="https://wa.me/5545999923876?text=Ol%C3%A1%2C%20Nathan%21%20Vi%20o%20site%20da%20Santana%20Instala%C3%A7%C3%B5es%20El%C3%A9tricas%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20em%20Foz%20do%20Igua%C3%A7u." target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-2.5 rounded-xl px-6 py-3.5 text-base font-semibold shadow-lg transition-opacity hover:opacity-95"
+             style="background-color: var(--accent); color: var(--accent-contrast);">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+            <span>Solicitar Orçamento no WhatsApp</span>
+          </a>
+          <a href="#servicos"
+             class="inline-flex items-center justify-center gap-2 rounded-xl border px-6 py-3.5 text-base font-medium transition-colors"
+             style="border-color: var(--border-subtle); background-color: var(--surface);">
+            <span>Ver Especialidades</span>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+        
+        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm" style="color: var(--text-muted);">
+          
+          <li class="flex items-start gap-2">
+            <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span>Registro Oficial CRT: 0131230500</span>
+          </li>
+          
+          <li class="flex items-start gap-2">
+            <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span>Atendimento em Foz do Iguaçu/PR e Fronteira</span>
+          </li>
+          
+          <li class="flex items-start gap-2">
+            <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span>Painéis de Comando, Industrial, LED e Fechaduras Digitais</span>
+          </li>
+          
+        </ul>
+        
+      </div>
+
+      <div class="lg:col-span-5">
+        <div class="rounded-2xl border p-6 sm:p-7 shadow-xl" style="background-color: var(--surface); border-color: var(--border-subtle);">
+          
+          <div class="rounded-xl p-6 mb-5 border" style="background-color: var(--bg-secondary); border-color: var(--border-subtle);">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-semibold uppercase tracking-wider" style="color: var(--accent);">Reputação Local</span>
+              <span class="inline-flex items-center gap-1 text-sm font-bold" style="color: var(--accent);">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg> 0.0
+              </span>
+            </div>
+            <p class="font-heading text-2xl font-bold mb-2">Santana Instalações Elétricas</p>
+            <p class="text-sm leading-relaxed" style="color: var(--text-muted);">Santana Instalações Elétricas • Técnico em Eletrotécnica CRT: 0131230500</p>
+          </div>
+          
+
+          <div class="space-y-3 text-sm">
+            
+            <div class="flex items-start gap-2.5" style="color: var(--text-muted);">
+              <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+              <span>Atendimento em Foz do Iguaçu/PR e Região de Fronteira</span>
+            </div>
+            
+            <div class="flex items-center gap-2.5" style="color: var(--text-muted);">
+              <span class="shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+              <span>Seg a Sáb, 08h às 19h</span>
+            </div>
+            <div class="flex items-center gap-2.5" style="color: var(--text-muted);">
+              <span class="shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+              <span>(45) 99992-3876</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+</section>
+    
+
+<section class="border-y py-6" style="background-color: var(--bg-secondary); border-color: var(--border-subtle);">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+      
+      <div class="flex items-center gap-3.5">
+        <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border"
+             style="background-color: var(--surface); border-color: var(--border-subtle); color: var(--accent);">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+        </div>
+        <div class="min-w-0">
+          <p class="text-base sm:text-lg font-bold leading-tight truncate">CRT: 0131230500</p>
+          <p class="text-xs sm:text-sm truncate" style="color: var(--text-muted);">Registro Profissional</p>
+        </div>
+      </div>
+      
+      <div class="flex items-center gap-3.5">
+        <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border"
+             style="background-color: var(--surface); border-color: var(--border-subtle); color: var(--accent);">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div class="min-w-0">
+          <p class="text-base sm:text-lg font-bold leading-tight truncate">Foz do Iguaçu/PR e Região</p>
+          <p class="text-xs sm:text-sm truncate" style="color: var(--text-muted);">Área de Atendimento</p>
+        </div>
+      </div>
+      
+      <div class="flex items-center gap-3.5">
+        <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border"
+             style="background-color: var(--surface); border-color: var(--border-subtle); color: var(--accent);">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></svg>
+        </div>
+        <div class="min-w-0">
+          <p class="text-base sm:text-lg font-bold leading-tight truncate">Automação &amp; Painéis</p>
+          <p class="text-xs sm:text-sm truncate" style="color: var(--text-muted);">Especialidade Técnica</p>
+        </div>
+      </div>
+      
+      <div class="flex items-center gap-3.5">
+        <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border"
+             style="background-color: var(--surface); border-color: var(--border-subtle); color: var(--accent);">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        </div>
+        <div class="min-w-0">
+          <p class="text-base sm:text-lg font-bold leading-tight truncate">Segurança &amp; NBR 5410</p>
+          <p class="text-xs sm:text-sm truncate" style="color: var(--text-muted);">Padrão de Execução</p>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+    <div class="w-full overflow-hidden leading-none pointer-events-none select-none opacity-80" aria-hidden="true">
+  <div class="mx-auto max-w-6xl px-4 [&>svg]:w-full [&>svg]:h-10 sm:[&>svg]:h-14 [&>svg]:block">
+    <svg width="1921" height="106" viewBox="0 0 1921 106" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M1920.4 0.404848L0.385986 0.404297V14.7902H798.465C813.088 14.7902 827.111 21.1684 837.451 32.5212L888.046 88.0732C898.386 99.426 912.41 105.804 927.033 105.804H1920.4C1920.4 70.6711 1920.4 35.538 1920.4 0.404848Z" fill="white"/>
+</svg>
+
+  </div>
+</div>
+    
+<section class="py-16 sm:py-20">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-center mb-12 max-w-2xl mx-auto">
+      Por que contratar um Técnico em Eletrotécnica registrado?
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="rounded-2xl border p-6 sm:p-8" style="background-color: var(--bg-secondary); border-color: var(--border-subtle);">
+        <p class="text-xs font-semibold uppercase tracking-wider mb-3" style="color: var(--text-muted);">Cenário Comum</p>
+        <h3 class="text-xl sm:text-2xl font-bold mb-5">Riscos de instalações improvisadas</h3>
+        <ul class="space-y-3.5">
+          
+          <li class="flex items-start gap-3 text-sm sm:text-base" style="color: var(--text-muted);">
+            <span class="mt-1 h-2 w-2 rounded-full shrink-0 bg-rose-400/80"></span>
+            <span>Quadros elétricos desorganizados, sem identificação de circuitos e sem proteção adequada.</span>
+          </li>
+          
+          <li class="flex items-start gap-3 text-sm sm:text-base" style="color: var(--text-muted);">
+            <span class="mt-1 h-2 w-2 rounded-full shrink-0 bg-rose-400/80"></span>
+            <span>Paradas inesperadas em máquinas industriais e bombas d&#39;água por falta de automação correta.</span>
+          </li>
+          
+          <li class="flex items-start gap-3 text-sm sm:text-base" style="color: var(--text-muted);">
+            <span class="mt-1 h-2 w-2 rounded-full shrink-0 bg-rose-400/80"></span>
+            <span>Serviços sem respaldo técnico ou registro profissional, gerando retrabalho e risco de curto-circuito.</span>
+          </li>
+          
+        </ul>
+      </div>
+
+      <div class="rounded-2xl border p-6 sm:p-8" style="background-color: var(--surface); border-color: color-mix(in srgb, var(--accent) 45%, var(--border-subtle));">
+        <p class="text-xs font-semibold uppercase tracking-wider mb-3" style="color: var(--accent);">Nossa Entrega</p>
+        <h3 class="text-xl sm:text-2xl font-bold mb-5">O padrão Santana Instalações Elétricas</h3>
+        <ul class="space-y-3.5">
+          
+          <li class="flex items-start gap-3 text-sm sm:text-base">
+            <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span>Execução acompanhada por Técnico em Eletrotécnica com registro ativo (CRT: 0131230500).</span>
+          </li>
+          
+          <li class="flex items-start gap-3 text-sm sm:text-base">
+            <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span>Montagem limpa de painéis de comando com disjuntores, contatores, sinaleiros e alternância automática.</span>
+          </li>
+          
+          <li class="flex items-start gap-3 text-sm sm:text-base">
+            <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span>Diagnóstico direto e orçamento claro pelo WhatsApp para obras residenciais, prediais e industriais.</span>
+          </li>
+          
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+    
+<section id="servicos" class="py-16 sm:py-24" style="background-color: var(--bg-secondary);">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="max-w-2xl mb-12">
+      <p class="text-xs font-semibold uppercase tracking-widest mb-2" style="color: var(--accent);">Especialidades Técnicas</p>
+      <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-3">Soluções completas em elétrica e automação</h2>
+      
+      <p class="text-base sm:text-lg" style="color: var(--text-muted);">Do projeto residencial ao maquinário industrial em Foz do Iguaçu/PR, cada serviço é executado com segurança e acabamento profissional.</p>
+      
+    </div>
+
+    <div class="spotlight-grid grid grid-cols-1 md:grid-cols-3 gap-5">
+      
+      
+      <article class="spotlight-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between md:col-span-2">
+        <div>
+          <div class="flex items-center justify-between gap-3 mb-5">
+            <div class="flex h-11 w-11 items-center justify-center rounded-xl border"
+                 style="background-color: var(--bg-secondary); border-color: var(--border-subtle); color: var(--accent);">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
+            </div>
+            
+            <span class="rounded-full px-3 py-1 text-xs font-semibold border"
+                  style="border-color: var(--border-subtle); color: var(--accent);">
+              Automação
+            </span>
+            
+          </div>
+          <h3 class="text-xl sm:text-2xl font-bold mb-2.5">Painéis de Comando &amp; Automação</h3>
+          <p class="text-sm sm:text-base leading-relaxed mb-6" style="color: var(--text-muted);">Montagem, organização e manutenção de quadros de comando com disjuntores, contatores, sinaleiros e sistemas de alternância automática para bombas d&#39;água.</p>
+        </div>
+
+        <a href="https://wa.me/5545999923876?text=Ol%C3%A1%2C%20Nathan%21%20Preciso%20de%20or%C3%A7amento%20para%20Pain%C3%A9is%20de%20Comando%20e%20Automa%C3%A7%C3%A3o%20em%20Foz%20do%20Igua%C3%A7u." target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 text-sm font-semibold transition-opacity hover:opacity-80"
+           style="color: var(--accent);">
+          <span>Solicitar atendimento</span>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+      </article>
+      
+      
+      <article class="spotlight-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between ">
+        <div>
+          <div class="flex items-center justify-between gap-3 mb-5">
+            <div class="flex h-11 w-11 items-center justify-center rounded-xl border"
+                 style="background-color: var(--bg-secondary); border-color: var(--border-subtle); color: var(--accent);">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
+            </div>
+            
+            <span class="rounded-full px-3 py-1 text-xs font-semibold border"
+                  style="border-color: var(--border-subtle); color: var(--accent);">
+              Industrial
+            </span>
+            
+          </div>
+          <h3 class="text-xl sm:text-2xl font-bold mb-2.5">Elétrica Industrial &amp; Maquinário</h3>
+          <p class="text-sm sm:text-base leading-relaxed mb-6" style="color: var(--text-muted);">Restauração elétrica completa, adequação de comandos e manutenção corretiva e preventiva em equipamentos comerciais e industriais.</p>
+        </div>
+
+        <a href="https://wa.me/5545999923876?text=Ol%C3%A1%2C%20Nathan%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20El%C3%A9trica%20Industrial%20e%20Maquin%C3%A1rio." target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 text-sm font-semibold transition-opacity hover:opacity-80"
+           style="color: var(--accent);">
+          <span>Solicitar atendimento</span>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+      </article>
+      
+      
+      <article class="spotlight-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between ">
+        <div>
+          <div class="flex items-center justify-between gap-3 mb-5">
+            <div class="flex h-11 w-11 items-center justify-center rounded-xl border"
+                 style="background-color: var(--bg-secondary); border-color: var(--border-subtle); color: var(--accent);">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
+            </div>
+            
+            <span class="rounded-full px-3 py-1 text-xs font-semibold border"
+                  style="border-color: var(--border-subtle); color: var(--accent);">
+              Iluminação
+            </span>
+            
+          </div>
+          <h3 class="text-xl sm:text-2xl font-bold mb-2.5">Iluminação LED &amp; Jardins com Fotocélula</h3>
+          <p class="text-sm sm:text-base leading-relaxed mb-6" style="color: var(--text-muted);">Instalação de perfis de LED, spots e pendentes para ambientes internos, além de iluminação de pergolados e áreas externas com acionamento automático via fotocélula.</p>
+        </div>
+
+        <a href="https://wa.me/5545999923876?text=Ol%C3%A1%2C%20Nathan%21%20Quero%20fazer%20um%20or%C3%A7amento%20para%20Ilumina%C3%A7%C3%A3o%20LED%20e%20Jardim%20com%20Fotoc%C3%A9lula." target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 text-sm font-semibold transition-opacity hover:opacity-80"
+           style="color: var(--accent);">
+          <span>Solicitar atendimento</span>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+      </article>
+      
+      
+      <article class="spotlight-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between ">
+        <div>
+          <div class="flex items-center justify-between gap-3 mb-5">
+            <div class="flex h-11 w-11 items-center justify-center rounded-xl border"
+                 style="background-color: var(--bg-secondary); border-color: var(--border-subtle); color: var(--accent);">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            
+            <span class="rounded-full px-3 py-1 text-xs font-semibold border"
+                  style="border-color: var(--border-subtle); color: var(--accent);">
+              Residencial &amp; Predial
+            </span>
+            
+          </div>
+          <h3 class="text-xl sm:text-2xl font-bold mb-2.5">Fechaduras Digitais &amp; Residencial/Predial</h3>
+          <p class="text-sm sm:text-base leading-relaxed mb-6" style="color: var(--text-muted);">Instalação e configuração de fechaduras eletrônicas digitais, além de infraestrutura elétrica completa e segura para residências, apartamentos e condomínios.</p>
+        </div>
+
+        <a href="https://wa.me/5545999923876?text=Ol%C3%A1%2C%20Nathan%21%20Preciso%20de%20atendimento%20para%20Fechadura%20Digital%20ou%20El%C3%A9trica%20Residencial/Predial." target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 text-sm font-semibold transition-opacity hover:opacity-80"
+           style="color: var(--accent);">
+          <span>Solicitar atendimento</span>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+      </article>
+      
+    </div>
+  </div>
+</section>
+    <div class="w-full overflow-hidden leading-none pointer-events-none select-none opacity-80" aria-hidden="true">
+  <div class="mx-auto max-w-6xl px-4 [&>svg]:w-full [&>svg]:h-10 sm:[&>svg]:h-14 [&>svg]:block">
+    <svg width="1921" height="106" viewBox="0 0 1921 106" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M1920.4 0.404848L0.385986 0.404297V14.7902H798.465C813.088 14.7902 827.111 21.1684 837.451 32.5212L888.046 88.0732C898.386 99.426 912.41 105.804 927.033 105.804H1920.4C1920.4 70.6711 1920.4 35.538 1920.4 0.404848Z" fill="white"/>
+</svg>
+
+  </div>
+</div>
+    
+<section id="sobre" class="py-16 sm:py-20">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7">
+        <p class="text-xs font-semibold uppercase tracking-widest mb-2" style="color: var(--accent);">Sobre Nós</p>
+        <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-5">Compromisso técnico com segurança e acabamento</h2>
+        <p class="text-base sm:text-lg leading-relaxed mb-6" style="color: var(--text-muted);">À frente da Santana Instalações Elétricas, Nathan Santana atua em Foz do Iguaçu/PR e região de fronteira unindo conhecimento técnico em Eletrotécnica (CRT: 0131230500) e prática de campo. Cada entrega — seja um quadro de automação para bombas, a restauração elétrica de maquinário industrial ou um projeto de iluminação em LED e fechaduras digitais — segue critérios rígidos de organização, confiabilidade e segurança.</p>
+        
+        <ul class="space-y-3">
+          
+          <li class="flex items-start gap-3 text-sm sm:text-base">
+            <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></span>
+            <span>Técnico em Eletrotécnica — CRT: 0131230500</span>
+          </li>
+          
+          <li class="flex items-start gap-3 text-sm sm:text-base">
+            <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></span>
+            <span>Atuação Residencial, Predial, Automação e Industrial</span>
+          </li>
+          
+          <li class="flex items-start gap-3 text-sm sm:text-base">
+            <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></span>
+            <span>Atendimento ágil em Foz do Iguaçu/PR e região</span>
+          </li>
+          
+        </ul>
+        
+      </div>
+
+      <div class="lg:col-span-5">
+        <div class="rounded-2xl border p-7" style="background-color: var(--surface); border-color: var(--border-subtle);">
+          
+          <div class="flex items-center gap-3 mb-4">
+            <div class="flex h-12 w-12 items-center justify-center rounded-xl"
+                 style="background-color: var(--bg-secondary); color: var(--accent);">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div>
+              <p class="font-bold text-lg">Santana Instalações Elétricas</p>
+              <p class="text-xs" style="color: var(--text-muted);">Foz do Iguaçu/PR</p>
+            </div>
+          </div>
+          <p class="text-sm leading-relaxed mb-5" style="color: var(--text-muted);">
+            Atendimento próximo, transparente e focado em resolver o que realmente importa para você com agilidade.
+          </p>
+          <a href="https://wa.me/5545999923876?text=Ol%C3%A1%2C%20Nathan%21%20Vi%20o%20site%20da%20Santana%20Instala%C3%A7%C3%B5es%20El%C3%A9tricas%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20em%20Foz%20do%20Igua%C3%A7u." target="_blank" rel="noopener noreferrer"
+             class="inline-flex w-full items-center justify-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold"
+             style="background-color: var(--accent); color: var(--accent-contrast);">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+            <span>Conversar com a equipe</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+    
+<section id="avaliacoes" class="py-16 sm:py-20" style="background-color: var(--bg-secondary);">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+      <div>
+        <div class="inline-flex items-center gap-1.5 text-sm font-semibold mb-2" style="color: var(--accent);">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.92 5.92 6.53.95-4.72 4.6 1.11 6.5L12 17.4l-5.84 3.07 1.11-6.5-4.72-4.6 6.53-.95L12 2.5z"/></svg>
+          <span>Nota 0.0 no Google</span>
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">Avaliações e Confiança em Foz do Iguaçu</h2>
+      </div>
+      
+      <a href="./avaliar/" class="inline-flex items-center gap-2 text-sm font-semibold hover:underline shrink-0" style="color: var(--accent);">
+        <span>Já é cliente? Avalie nosso atendimento</span>
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </a>
+      
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+      
+    </div>
+  </div>
+</section>
+    
+
+<section id="faq" class="py-16 sm:py-20">
+  <div class="mx-auto max-w-3xl px-4 sm:px-6">
+    <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-center mb-10">Dúvidas Frequentes</h2>
+    <div class="space-y-3">
+      
+      <details class="group rounded-xl border p-5" style="background-color: var(--surface); border-color: var(--border-subtle);">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-base">
+          <span>Quais regiões vocês atendem?</span>
+          <span class="shrink-0 transition-transform duration-200 group-open:rotate-90" style="color: var(--accent);">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </span>
+        </summary>
+        <p class="mt-3 text-sm sm:text-base leading-relaxed" style="color: var(--text-muted);">Atendemos residências, condomínios, comércios e indústrias em Foz do Iguaçu/PR e região de fronteira.</p>
+      </details>
+      
+      <details class="group rounded-xl border p-5" style="background-color: var(--surface); border-color: var(--border-subtle);">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-base">
+          <span>A Santana Instalações Elétricas possui registro técnico?</span>
+          <span class="shrink-0 transition-transform duration-200 group-open:rotate-90" style="color: var(--accent);">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </span>
+        </summary>
+        <p class="mt-3 text-sm sm:text-base leading-relaxed" style="color: var(--text-muted);">Sim. Todos os serviços contam com responsabilidade técnica de Técnico em Eletrotécnica registrado sob o CRT: 0131230500.</p>
+      </details>
+      
+      <details class="group rounded-xl border p-5" style="background-color: var(--surface); border-color: var(--border-subtle);">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-base">
+          <span>Vocês montam painéis de comando e automação sob medida?</span>
+          <span class="shrink-0 transition-transform duration-200 group-open:rotate-90" style="color: var(--accent);">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </span>
+        </summary>
+        <p class="mt-3 text-sm sm:text-base leading-relaxed" style="color: var(--text-muted);">Sim. Projetamos, montamos e damos manutenção em quadros de comando com contatores, disjuntores, sinaleiros e sistemas de alternância automática de bombas.</p>
+      </details>
+      
+      <details class="group rounded-xl border p-5" style="background-color: var(--surface); border-color: var(--border-subtle);">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-base">
+          <span>Como solicitar um orçamento rápido?</span>
+          <span class="shrink-0 transition-transform duration-200 group-open:rotate-90" style="color: var(--accent);">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </span>
+        </summary>
+        <p class="mt-3 text-sm sm:text-base leading-relaxed" style="color: var(--text-muted);">Basta clicar em qualquer botão de WhatsApp nesta página para falar diretamente com o Nathan pelo número (45) 99992-3876 e descrever sua necessidade.</p>
+      </details>
+      
+    </div>
+  </div>
+</section>
+
+    
+<section id="contato" class="py-16 sm:py-24" style="background-color: var(--bg-secondary);">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="rounded-3xl border p-8 sm:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center"
+         style="background-color: var(--surface); border-color: var(--border-subtle);">
+      <div class="lg:col-span-7">
+        <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-4">Precisa de eletricista técnico ou automação em Foz do Iguaçu?</h2>
+        <p class="text-base sm:text-lg leading-relaxed mb-7" style="color: var(--text-muted);">Fale diretamente pelo WhatsApp (45) 99992-3876 e receba orientação técnica para sua obra, empresa ou residência.</p>
+        <div class="flex flex-wrap items-center gap-3.5">
+          <a href="https://wa.me/5545999923876?text=Ol%C3%A1%2C%20Nathan%21%20Vi%20o%20site%20da%20Santana%20Instala%C3%A7%C3%B5es%20El%C3%A9tricas%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20em%20Foz%20do%20Igua%C3%A7u." target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2.5 rounded-xl px-6 py-3.5 text-base font-semibold shadow-lg transition-opacity hover:opacity-95"
+             style="background-color: var(--accent); color: var(--accent-contrast);">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+            <span>Chamar no WhatsApp Agora</span>
+          </a>
+          
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 rounded-2xl border p-6 space-y-4 text-sm" style="background-color: var(--bg-secondary); border-color: var(--border-subtle);">
+        <p class="font-bold text-base">Informações de Atendimento</p>
+        
+        <div class="flex items-start gap-3" style="color: var(--text-muted);">
+          <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <span>Atendimento em Foz do Iguaçu/PR e Região de Fronteira</span>
+        </div>
+        
+        <div class="flex items-center gap-3" style="color: var(--text-muted);">
+          <span class="shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+          <span>Seg a Sáb, 08h às 19h</span>
+        </div>
+        <div class="flex items-center gap-3" style="color: var(--text-muted);">
+          <span class="shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+          <span>(45) 99992-3876</span>
+        </div>
+        
+        <div class="flex items-center gap-3" style="color: var(--text-muted);">
+          <span class="shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></span>
+          <a href="https://www.instagram.com/santana_eletricista.79/" target="_blank" rel="noopener noreferrer" class="hover:underline">Instagram Oficial</a>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+</section>
+  </main>
+  <footer class="border-t py-8 text-xs sm:text-sm" style="border-color: var(--border-subtle); color: var(--text-muted);">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+    <p>© Santana Instalações Elétricas — Foz do Iguaçu/PR. Todos os direitos reservados.</p>
+    <div class="flex items-center gap-4">
+      
+      <a href="./avaliar/" class="hover:underline" style="color: var(--accent);">Avaliar atendimento</a>
+      
+      
+      <span class="rounded-full border px-3 py-1 text-[11px]" style="border-color: var(--border-subtle);">
+        Prévia exclusiva para Santana Instalações Elétricas
+      </span>
+      
+    </div>
+  </div>
+</footer>
+
+  <!-- Sticky Mobile WhatsApp CTA -->
+  <div class="fixed bottom-4 inset-x-4 z-50 md:hidden">
+    <a href="https://wa.me/5545999923876?text=Ol%C3%A1%2C%20Nathan%21%20Vi%20o%20site%20da%20Santana%20Instala%C3%A7%C3%B5es%20El%C3%A9tricas%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20em%20Foz%20do%20Igua%C3%A7u." target="_blank" rel="noopener noreferrer"
+       class="flex items-center justify-center gap-2.5 w-full py-3.5 px-5 rounded-xl font-semibold shadow-2xl transition-transform active:scale-[0.98]"
+       style="background-color: var(--accent); color: var(--accent-contrast);">
+      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+      <span>Solicitar Orçamento no WhatsApp</span>
+    </a>
+  </div>
+
+  <script>
+    document.querySelectorAll('.spotlight-grid').forEach((grid) => {
+      grid.addEventListener('mousemove', (e) => {
+        grid.querySelectorAll('.spotlight-card').forEach((card) => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty('--mouse-x', `${e.clientX - rect.left}px`);
+          card.style.setProperty('--mouse-y', `${e.clientY - rect.top}px`);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
