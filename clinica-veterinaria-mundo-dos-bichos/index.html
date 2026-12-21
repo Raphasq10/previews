@@ -1,0 +1,697 @@
+
+
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clinica Veterinaria Mundo dos Bichos — O cuidado que seu pet merece com a praticidade que voce precisa</title>
+  <meta name="description" content="Consultas, banho e tosa, hotelzinho e pet shop em Foz do Iguacu. Agende agora pelo formulario abaixo." />
+  <meta property="og:title" content="Clinica Veterinaria Mundo dos Bichos | Clinica Veterinaria e Pet Shop" />
+  <meta property="og:description" content="Consultas, banho e tosa, hotelzinho e pet shop em Foz do Iguacu. Agende agora pelo formulario abaixo." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=DM%20Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['"Outfit"', 'serif'],
+            body: ['"DM Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --bg-primary: #F7FAF9;
+      --bg-secondary: #ECF3F1;
+      --surface: #FFFFFF;
+      --accent: #0F766E;
+      --accent-hover: #0D5C56;
+      --accent-contrast: #FFFFFF;
+      --text-primary: #0F172A;
+      --text-muted: #475569;
+      --border-subtle: #D6E5E1;
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: "DM Sans", system-ui, sans-serif;
+    }
+
+    h1, h2, h3, .font-heading {
+      font-family: "Outfit", Georgia, serif;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .spotlight-card {
+      position: relative;
+      background-color: var(--surface);
+      border: 1px solid var(--border-subtle);
+      overflow: hidden;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .spotlight-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(
+        480px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+        color-mix(in srgb, var(--accent) 16%, transparent),
+        transparent 45%
+      );
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .spotlight-card:hover::before {
+      opacity: 1;
+    }
+
+    .spotlight-card:hover {
+      border-color: color-mix(in srgb, var(--accent) 55%, var(--border-subtle));
+      transform: translateY(-2px);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[var(--accent)] selection:text-[var(--accent-contrast)] pb-20 md:pb-0">
+
+  
+<header class="sticky top-0 z-40 border-b backdrop-blur-md" style="background-color: color-mix(in srgb, var(--bg-primary) 92%, transparent); border-color: var(--border-subtle);">
+  <!-- Top Utility Bar (Desktop) -->
+  <div class="hidden md:block border-b text-xs" style="background-color: var(--bg-secondary); border-color: var(--border-subtle); color: var(--text-muted);">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 h-9 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-5">
+        <a href="tel:+5545998428480" class="inline-flex items-center gap-1.5 hover:text-[var(--text-primary)] transition-colors">
+          <span style="color: var(--accent);"><svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+          <span>(45) 99842-8480</span>
+        </a>
+        
+        <span class="inline-flex items-center gap-1.5">
+          <span style="color: var(--accent);"><svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+          <span>Segunda a sexta, 8h-12h e 13h30-18h; sabado, 8h-12h</span>
+        </span>
+        
+      </div>
+      <div class="flex items-center gap-1.5">
+        <span style="color: var(--accent);"><svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+        <span>Foz do Iguacu - PR</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation -->
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+    <a href="#" class="flex items-center gap-3 min-w-0">
+      
+      <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg font-heading text-lg font-bold tracking-tight"
+            style="background-color: var(--accent); color: var(--accent-contrast);">
+        CV
+      </span>
+      
+      <div class="truncate">
+        <span class="block font-semibold text-sm sm:text-base truncate">Clinica Veterinaria Mundo dos Bichos</span>
+        <span class="block text-xs truncate" style="color: var(--text-muted);">Cuidado completo, carinho e dedicacao para o seu melhor amigo em Foz do Iguacu.</span>
+      </div>
+    </a>
+
+    <nav class="hidden md:flex items-center gap-6 text-sm font-medium" style="color: var(--text-muted);">
+      <a href="#servicos" class="hover:text-[var(--text-primary)] transition-colors">Serviços</a>
+      
+      <a href="#sobre" class="hover:text-[var(--text-primary)] transition-colors">Credenciais</a>
+      
+      
+      
+      <a href="#faq" class="hover:text-[var(--text-primary)] transition-colors">Dúvidas</a>
+      
+    </nav>
+
+    <a href="https://wa.me/5545998428480?text=Ola%21%20Gostaria%20de%20agendar%20um%20atendimento." target="_blank" rel="noopener noreferrer"
+       class="inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold transition-opacity hover:opacity-90 shrink-0"
+       style="background-color: var(--accent); color: var(--accent-contrast);">
+      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+      <span class="hidden sm:inline">Orçamento</span>
+      <span class="sm:hidden">WhatsApp</span>
+    </a>
+  </div>
+</header>
+  <main>
+    
+<section class="relative overflow-hidden pt-12 pb-16 sm:pt-20 sm:pb-24">
+  
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+      <div class="lg:col-span-7">
+        <div class="inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-xs font-medium mb-6"
+             style="background-color: var(--surface); border-color: var(--border-subtle); color: var(--accent);">
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          <span>Atendimento com Horario Marcado</span>
+        </div>
+        <h1 class="text-4xl sm:text-5xl lg:text-[3.4rem] font-bold tracking-tight leading-[1.08] mb-5">
+          O cuidado que seu pet merece com a praticidade que voce precisa
+        </h1>
+        
+        <p class="text-base sm:text-lg leading-relaxed mb-8 max-w-xl" style="color: var(--text-muted);">
+          Consultas, banho e tosa, hotelzinho e pet shop em Foz do Iguacu. Agende agora pelo formulario abaixo.
+        </p>
+        
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 mb-8">
+          <a href="https://wa.me/5545998428480?text=Ola%21%20Gostaria%20de%20agendar%20um%20atendimento." target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-2.5 rounded-xl px-6 py-3.5 text-base font-semibold shadow-lg transition-opacity hover:opacity-95"
+             style="background-color: var(--accent); color: var(--accent-contrast);">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+            <span>Agendar pelo WhatsApp</span>
+          </a>
+          
+          <a href="#servicos"
+             class="inline-flex items-center justify-center gap-2 rounded-xl border px-6 py-3.5 text-base font-medium transition-colors"
+             style="border-color: var(--border-subtle); background-color: var(--surface);">
+            <span>Ver Nossos Servicos</span>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          
+        </div>
+        
+        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm" style="color: var(--text-muted);">
+          
+          <li class="flex items-start gap-2">
+            <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span>Segunda a sexta: 8h-12h e 13h30-18h</span>
+          </li>
+          
+          <li class="flex items-start gap-2">
+            <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span>Sabado: 8h-12h</span>
+          </li>
+          
+          <li class="flex items-start gap-2">
+            <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span>Atendimento dedicado em Foz do Iguacu</span>
+          </li>
+          
+        </ul>
+        
+      </div>
+
+      <div class="lg:col-span-5">
+        <div class="rounded-2xl border p-6 sm:p-7 shadow-xl" style="background-color: var(--surface); border-color: var(--border-subtle);">
+          <div class="rounded-xl p-6 mb-5 border" style="background-color: var(--bg-secondary); border-color: var(--border-subtle);">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-semibold uppercase tracking-wider" style="color: var(--accent);">
+                Atendimento Especializado
+              </span>
+              
+            </div>
+            <p class="font-heading text-2xl font-bold mb-2">Clinica Veterinaria Mundo dos Bichos</p>
+            <p class="text-sm leading-relaxed" style="color: var(--text-muted);">Formulario de Agendamento Interativo</p>
+          </div>
+
+          <div class="space-y-3 text-sm">
+            
+            <div class="flex items-start gap-2.5" style="color: var(--text-muted);">
+              <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+              <span>Foz do Iguacu - PR</span>
+            </div>
+            
+            <div class="flex items-center gap-2.5" style="color: var(--text-muted);">
+              <span class="shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+              <span>Segunda a sexta, 8h-12h e 13h30-18h; sabado, 8h-12h</span>
+            </div>
+            <div class="flex items-center gap-2.5" style="color: var(--text-muted);">
+              <span class="shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+              <span>(45) 99842-8480</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+</section>
+    
+
+<section class="border-y py-6" style="background-color: var(--bg-secondary); border-color: var(--border-subtle);">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+      
+      <div class="flex items-center gap-3.5">
+        <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border"
+             style="background-color: var(--surface); border-color: var(--border-subtle); color: var(--accent);">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <div class="min-w-0">
+          <p class="text-base sm:text-lg font-bold leading-tight truncate">Seg-Sex 8h-12h e 13h30-18h, Sab 8h-12h</p>
+          <p class="text-xs sm:text-sm truncate" style="color: var(--text-muted);">Horario</p>
+        </div>
+      </div>
+      
+      <div class="flex items-center gap-3.5">
+        <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border"
+             style="background-color: var(--surface); border-color: var(--border-subtle); color: var(--accent);">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div class="min-w-0">
+          <p class="text-base sm:text-lg font-bold leading-tight truncate">Foz do Iguacu - PR</p>
+          <p class="text-xs sm:text-sm truncate" style="color: var(--text-muted);">Localizacao</p>
+        </div>
+      </div>
+      
+      <div class="flex items-center gap-3.5">
+        <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border"
+             style="background-color: var(--surface); border-color: var(--border-subtle); color: var(--accent);">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+        </div>
+        <div class="min-w-0">
+          <p class="text-base sm:text-lg font-bold leading-tight truncate">(45) 99842-8480</p>
+          <p class="text-xs sm:text-sm truncate" style="color: var(--text-muted);">WhatsApp</p>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+    <div class="w-full overflow-hidden leading-none pointer-events-none select-none opacity-80" aria-hidden="true">
+  <div class="mx-auto max-w-6xl px-4 [&>svg]:w-full [&>svg]:h-10 sm:[&>svg]:h-14 [&>svg]:block">
+    <svg width="372" height="45" viewBox="0 0 372 45" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M182.279 44.3689C101.897 44.3689 101.897 0.729492 0.281006 0.729492H371.86C268.728 0.729492 252.045 44.3689 182.279 44.3689Z" fill="white"/>
+<path d="M173.95 16.4673L186.071 28.6315L198.192 16.4673" fill="white"/>
+<path d="M173.95 16.4673L186.071 28.6315L198.192 16.4673" stroke="black" stroke-width="4.04032" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+  </div>
+</div>
+    
+
+<section class="py-16 sm:py-20">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-center mb-12 max-w-2xl mx-auto">
+      Por que escolher a Mundo dos Bichos?
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="rounded-2xl border p-6 sm:p-8" style="background-color: var(--bg-secondary); border-color: var(--border-subtle);">
+        <p class="text-xs font-semibold uppercase tracking-wider mb-3" style="color: var(--text-muted);">Cenário Comum</p>
+        <h3 class="text-xl sm:text-2xl font-bold mb-5">O que costuma travar quem busca esse servico</h3>
+        <ul class="space-y-3.5">
+          
+          <li class="flex items-start gap-3 text-sm sm:text-base" style="color: var(--text-muted);">
+            <span class="mt-1 h-2 w-2 rounded-full shrink-0 bg-rose-400/80"></span>
+            <span>Dificuldade para encontrar horarios disponiveis.</span>
+          </li>
+          
+          <li class="flex items-start gap-3 text-sm sm:text-base" style="color: var(--text-muted);">
+            <span class="mt-1 h-2 w-2 rounded-full shrink-0 bg-rose-400/80"></span>
+            <span>Falta de organizacao no atendimento.</span>
+          </li>
+          
+          <li class="flex items-start gap-3 text-sm sm:text-base" style="color: var(--text-muted);">
+            <span class="mt-1 h-2 w-2 rounded-full shrink-0 bg-rose-400/80"></span>
+            <span>Atendimento veterinario sem hora marcada.</span>
+          </li>
+          
+        </ul>
+      </div>
+
+      <div class="rounded-2xl border p-6 sm:p-8" style="background-color: var(--surface); border-color: color-mix(in srgb, var(--accent) 45%, var(--border-subtle));">
+        <p class="text-xs font-semibold uppercase tracking-wider mb-3" style="color: var(--accent);">Nossa Entrega</p>
+        <h3 class="text-xl sm:text-2xl font-bold mb-5">Como entregamos resultado com seguranca</h3>
+        <ul class="space-y-3.5">
+          
+          <li class="flex items-start gap-3 text-sm sm:text-base">
+            <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span>Agendamento organizado via WhatsApp.</span>
+          </li>
+          
+          <li class="flex items-start gap-3 text-sm sm:text-base">
+            <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span>Estrutura aconchegante para o pet.</span>
+          </li>
+          
+          <li class="flex items-start gap-3 text-sm sm:text-base">
+            <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+            <span>Consulta veterinaria atenciosa.</span>
+          </li>
+          
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+    
+<section id="servicos" class="py-14 sm:py-20" style="background-color: var(--bg-secondary);">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="max-w-2xl mb-10">
+      
+      <p class="text-xs font-semibold uppercase tracking-widest mb-2" style="color: var(--accent);">Nossos Servicos</p>
+      
+      <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-2">Tudo o que seu pet precisa</h2>
+      
+      <p class="text-base sm:text-lg" style="color: var(--text-muted);">Profissionais dedicados ao conforto e saude do seu animal.</p>
+      
+    </div>
+
+    
+    <div class="spotlight-grid grid grid-cols-1 md:grid-cols-3 gap-6">
+      
+      
+      <article class="group spotlight-card rounded-2xl flex flex-col justify-between md:col-span-2">
+        
+
+        <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between">
+          <div>
+            
+            <div class="flex items-center justify-between gap-3 mb-5">
+              <div class="flex h-11 w-11 items-center justify-center rounded-xl border"
+                   style="background-color: var(--bg-secondary); border-color: var(--border-subtle); color: var(--accent);">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg>
+              </div>
+              
+              <span class="rounded-full px-3 py-1 text-xs font-semibold border"
+                    style="border-color: var(--border-subtle); color: var(--accent);">
+                Saude
+              </span>
+              
+            </div>
+            
+            <h3 class="text-xl font-bold mb-2">Consulta</h3>
+            
+            <p class="text-sm sm:text-base leading-relaxed mb-5" style="color: var(--text-muted);">Atendimento clinico dedicado para avaliar a saude do seu pet.</p>
+            
+          </div>
+
+          <a href="https://wa.me/5545998428480?text=Ola%21%20Gostaria%20de%20agendar%20uma%20Consulta." target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 text-sm font-semibold transition-opacity hover:opacity-80 mt-2"
+             style="color: var(--accent);">
+            <span>Solicitar orçamento</span>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+      
+      
+      <article class="group spotlight-card rounded-2xl flex flex-col justify-between ">
+        
+
+        <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between">
+          <div>
+            
+            <div class="flex items-center justify-between gap-3 mb-5">
+              <div class="flex h-11 w-11 items-center justify-center rounded-xl border"
+                   style="background-color: var(--bg-secondary); border-color: var(--border-subtle); color: var(--accent);">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
+              </div>
+              
+              <span class="rounded-full px-3 py-1 text-xs font-semibold border"
+                    style="border-color: var(--border-subtle); color: var(--accent);">
+                Estetica
+              </span>
+              
+            </div>
+            
+            <h3 class="text-xl font-bold mb-2">Banho e tosa</h3>
+            
+            <p class="text-sm sm:text-base leading-relaxed mb-5" style="color: var(--text-muted);">Higienizacao completa e tosas personalizadas.</p>
+            
+          </div>
+
+          <a href="https://wa.me/5545998428480?text=Ola%21%20Gostaria%20de%20agendar%20Banho%20e%20tosa." target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 text-sm font-semibold transition-opacity hover:opacity-80 mt-2"
+             style="color: var(--accent);">
+            <span>Solicitar orçamento</span>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+      
+      
+      <article class="group spotlight-card rounded-2xl flex flex-col justify-between ">
+        
+
+        <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between">
+          <div>
+            
+            <div class="flex items-center justify-between gap-3 mb-5">
+              <div class="flex h-11 w-11 items-center justify-center rounded-xl border"
+                   style="background-color: var(--bg-secondary); border-color: var(--border-subtle); color: var(--accent);">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
+              </div>
+              
+              <span class="rounded-full px-3 py-1 text-xs font-semibold border"
+                    style="border-color: var(--border-subtle); color: var(--accent);">
+                Hospedagem
+              </span>
+              
+            </div>
+            
+            <h3 class="text-xl font-bold mb-2">Hotelzinho</h3>
+            
+            <p class="text-sm sm:text-base leading-relaxed mb-5" style="color: var(--text-muted);">Hospedagem segura para o seu pet.</p>
+            
+          </div>
+
+          <a href="https://wa.me/5545998428480?text=Ola%21%20Gostaria%20de%20saber%20mais%20sobre%20o%20Hotelzinho." target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 text-sm font-semibold transition-opacity hover:opacity-80 mt-2"
+             style="color: var(--accent);">
+            <span>Solicitar orçamento</span>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+      
+      
+      <article class="group spotlight-card rounded-2xl flex flex-col justify-between ">
+        
+
+        <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between">
+          <div>
+            
+            <div class="flex items-center justify-between gap-3 mb-5">
+              <div class="flex h-11 w-11 items-center justify-center rounded-xl border"
+                   style="background-color: var(--bg-secondary); border-color: var(--border-subtle); color: var(--accent);">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              </div>
+              
+              <span class="rounded-full px-3 py-1 text-xs font-semibold border"
+                    style="border-color: var(--border-subtle); color: var(--accent);">
+                Produtos
+              </span>
+              
+            </div>
+            
+            <h3 class="text-xl font-bold mb-2">Pet shop</h3>
+            
+            <p class="text-sm sm:text-base leading-relaxed mb-5" style="color: var(--text-muted);">Acessorios e produtos selecionados.</p>
+            
+          </div>
+
+          <a href="https://wa.me/5545998428480?text=Ola%21%20Gostaria%20de%20consultar%20produtos%20no%20Pet%20shop." target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 text-sm font-semibold transition-opacity hover:opacity-80 mt-2"
+             style="color: var(--accent);">
+            <span>Solicitar orçamento</span>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+      
+    </div>
+  </div>
+</section>
+    <div class="w-full overflow-hidden leading-none pointer-events-none select-none opacity-80" aria-hidden="true">
+  <div class="mx-auto max-w-6xl px-4 [&>svg]:w-full [&>svg]:h-10 sm:[&>svg]:h-14 [&>svg]:block">
+    <svg width="372" height="45" viewBox="0 0 372 45" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M182.279 44.3689C101.897 44.3689 101.897 0.729492 0.281006 0.729492H371.86C268.728 0.729492 252.045 44.3689 182.279 44.3689Z" fill="white"/>
+<path d="M173.95 16.4673L186.071 28.6315L198.192 16.4673" fill="white"/>
+<path d="M173.95 16.4673L186.071 28.6315L198.192 16.4673" stroke="black" stroke-width="4.04032" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+  </div>
+</div>
+    
+
+<section id="sobre" class="py-14 sm:py-20">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-7">
+        <p class="text-xs font-semibold uppercase tracking-widest mb-2" style="color: var(--accent);">Credenciais Técnicas</p>
+        <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-4">Sobre a Mundo dos Bichos</h2>
+        
+        <p class="text-base sm:text-lg leading-relaxed mb-6" style="color: var(--text-muted);">Somos uma clinica veterinaria e pet shop em Foz do Iguacu comprometida com o bem-estar animal.</p>
+        
+        
+        <ul class="space-y-3">
+          
+          <li class="flex items-start gap-3 text-sm sm:text-base">
+            <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></span>
+            <span>Horarios fixos de segunda a sabado</span>
+          </li>
+          
+          <li class="flex items-start gap-3 text-sm sm:text-base">
+            <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></span>
+            <span>Atendimento humanizado</span>
+          </li>
+          
+        </ul>
+        
+      </div>
+
+      <div class="lg:col-span-5">
+        <div class="rounded-2xl border p-6 sm:p-7" style="background-color: var(--surface); border-color: var(--border-subtle);">
+          
+          <div class="flex items-center gap-3 mb-5">
+            <div class="flex h-11 w-11 items-center justify-center rounded-xl"
+                 style="background-color: var(--bg-secondary); color: var(--accent);">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <div>
+              <p class="font-bold text-base">Clinica Veterinaria Mundo dos Bichos</p>
+              <p class="text-xs" style="color: var(--text-muted);">Cuidado completo, carinho e dedicacao para o seu melhor amigo em Foz do Iguacu.</p>
+            </div>
+          </div>
+          <a href="https://wa.me/5545998428480?text=Ola%21%20Gostaria%20de%20agendar%20um%20atendimento." target="_blank" rel="noopener noreferrer"
+             class="inline-flex w-full items-center justify-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold transition-opacity hover:opacity-90"
+             style="background-color: var(--accent); color: var(--accent-contrast);">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+            <span>Falar no WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    
+
+    
+
+<section id="faq" class="py-16 sm:py-20">
+  <div class="mx-auto max-w-3xl px-4 sm:px-6">
+    <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-center mb-10">Dúvidas Frequentes</h2>
+    <div class="space-y-3">
+      
+      <details class="group rounded-xl border p-5" style="background-color: var(--surface); border-color: var(--border-subtle);">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-base">
+          <span>Quais sao os horarios de funcionamento?</span>
+          <span class="shrink-0 transition-transform duration-200 group-open:rotate-90" style="color: var(--accent);">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </span>
+        </summary>
+        <p class="mt-3 text-sm sm:text-base leading-relaxed" style="color: var(--text-muted);">Atendemos de segunda a sexta, das 8h as 12h e das 13h30 as 18h. Aos sabados, das 8h as 12h.</p>
+      </details>
+      
+      <details class="group rounded-xl border p-5" style="background-color: var(--surface); border-color: var(--border-subtle);">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-base">
+          <span>Como faco para agendar?</span>
+          <span class="shrink-0 transition-transform duration-200 group-open:rotate-90" style="color: var(--accent);">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </span>
+        </summary>
+        <p class="mt-3 text-sm sm:text-base leading-relaxed" style="color: var(--text-muted);">Utilize o formulario de agendamento em nosso site ou chame diretamente no WhatsApp (45) 99842-8480.</p>
+      </details>
+      
+    </div>
+  </div>
+</section>
+
+    
+<section id="contato" class="py-16 sm:py-24" style="background-color: var(--bg-secondary);">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="rounded-3xl border p-8 sm:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center"
+         style="background-color: var(--surface); border-color: var(--border-subtle);">
+      <div class="lg:col-span-7">
+        <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-4">Pronto para cuidar do seu pet?</h2>
+        <p class="text-base sm:text-lg leading-relaxed mb-7" style="color: var(--text-muted);">Entre em contato agora pelo WhatsApp.</p>
+        <div class="flex flex-wrap items-center gap-3.5">
+          <a href="https://wa.me/5545998428480?text=Ola%21%20Gostaria%20de%20agendar%20um%20atendimento." target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2.5 rounded-xl px-6 py-3.5 text-base font-semibold shadow-lg transition-opacity hover:opacity-95"
+             style="background-color: var(--accent); color: var(--accent-contrast);">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+            <span>Agendar pelo WhatsApp</span>
+          </a>
+          
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 rounded-2xl border p-6 space-y-4 text-sm" style="background-color: var(--bg-secondary); border-color: var(--border-subtle);">
+        <p class="font-bold text-base">Informações de Atendimento</p>
+        
+        <div class="flex items-start gap-3" style="color: var(--text-muted);">
+          <span class="mt-0.5 shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <span>Foz do Iguacu - PR</span>
+        </div>
+        
+        <div class="flex items-center gap-3" style="color: var(--text-muted);">
+          <span class="shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+          <span>Segunda a sexta, 8h-12h e 13h30-18h; sabado, 8h-12h</span>
+        </div>
+        <div class="flex items-center gap-3" style="color: var(--text-muted);">
+          <span class="shrink-0" style="color: var(--accent);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+          <span>(45) 99842-8480</span>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+</section>
+  </main>
+  <footer class="border-t py-8 text-xs sm:text-sm" style="border-color: var(--border-subtle); color: var(--text-muted);">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+    <p>© Clinica Veterinaria Mundo dos Bichos — Foz do Iguacu - PR. Todos os direitos reservados.</p>
+    <div class="flex items-center gap-4">
+      
+      
+      <span class="rounded-full border px-3 py-1 text-[11px]" style="border-color: var(--border-subtle);">
+        Prévia exclusiva para Clinica Veterinaria Mundo dos Bichos
+      </span>
+      
+    </div>
+  </div>
+</footer>
+
+  <!-- Sticky Mobile WhatsApp CTA -->
+  <div class="fixed bottom-4 inset-x-4 z-50 md:hidden">
+    <a href="https://wa.me/5545998428480?text=Ola%21%20Gostaria%20de%20agendar%20um%20atendimento." target="_blank" rel="noopener noreferrer"
+       class="flex items-center justify-center gap-2.5 w-full py-3.5 px-5 rounded-xl font-semibold shadow-2xl transition-transform active:scale-[0.98]"
+       style="background-color: var(--accent); color: var(--accent-contrast);">
+      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+      <span>Agendar pelo WhatsApp</span>
+    </a>
+  </div>
+
+  <script>
+    document.querySelectorAll('.spotlight-grid').forEach((grid) => {
+      grid.addEventListener('mousemove', (e) => {
+        grid.querySelectorAll('.spotlight-card').forEach((card) => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty('--mouse-x', `${e.clientX - rect.left}px`);
+          card.style.setProperty('--mouse-y', `${e.clientY - rect.top}px`);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
