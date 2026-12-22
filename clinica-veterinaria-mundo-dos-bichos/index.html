@@ -523,7 +523,7 @@
         </h2>
         
         <p class="text-base leading-relaxed max-w-[44ch] mb-8" style="color: var(--text-muted);">
-          Selecione o serviço, informe seu nome e o nome do seu pet. O botão abaixo abre o WhatsApp com a mensagem já pronta.
+          Marque um ou mais serviços, informe os dados abaixo e o horário desejado. O botão abre o WhatsApp com sua mensagem pronta.
         </p>
         
         <div class="space-y-3 border-t pt-6 text-sm" style="border-color: var(--border-subtle); color: var(--text-muted);">
@@ -548,36 +548,78 @@
           
           
           <div class="space-y-2">
-            <label for="wf-1-servico" class="block text-sm font-semibold" style="color: var(--text-primary);">
-              Serviço desejado <span style="color: var(--accent);">*</span>
-            </label>
-
             
-            <select
-              id="wf-1-servico"
-              name="servico"
-              data-label="Serviço desejado"
-              required
-              class="w-full rounded-2xl px-4 py-3.5 text-base transition-colors duration-150"
-              style="background-color: var(--bg-primary); color: var(--text-primary); border: 1px solid var(--border-subtle);"
-            >
-              <option value="">Selecione o serviço...</option>
-              
-              <option value="Consulta">Consulta</option>
-              
-              <option value="Banho e tosa">Banho e tosa</option>
-              
-              <option value="Hotelzinho">Hotelzinho</option>
-              
-              <option value="Pet shop">Pet shop</option>
-              
-            </select>
-
+            <fieldset data-checkbox-group="true" data-label="Serviços desejados" data-required="true">
+              <legend class="block text-sm font-semibold mb-2.5" style="color: var(--text-primary);">
+                Serviços desejados <span style="color: var(--accent);">*</span>
+                <span class="font-normal" style="color: var(--text-muted);">(pode marcar mais de um)</span>
+              </legend>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                
+                
+                <label for="wf-1-servicos-1"
+                       class="flex items-center gap-3 rounded-2xl border px-4 py-3 text-base cursor-pointer transition-[border-color,background-color] duration-150 has-[:checked]:border-[var(--accent)] has-[:checked]:bg-[var(--bg-secondary)]"
+                       style="background-color: var(--bg-primary); border-color: var(--border-subtle); color: var(--text-primary);">
+                  <input
+                    id="wf-1-servicos-1"
+                    type="checkbox"
+                    name="servicos"
+                    value="Consulta"
+                    class="h-4 w-4 rounded accent-[var(--accent)] shrink-0 cursor-pointer"
+                  />
+                  <span class="font-medium">Consulta</span>
+                </label>
+                
+                
+                <label for="wf-1-servicos-2"
+                       class="flex items-center gap-3 rounded-2xl border px-4 py-3 text-base cursor-pointer transition-[border-color,background-color] duration-150 has-[:checked]:border-[var(--accent)] has-[:checked]:bg-[var(--bg-secondary)]"
+                       style="background-color: var(--bg-primary); border-color: var(--border-subtle); color: var(--text-primary);">
+                  <input
+                    id="wf-1-servicos-2"
+                    type="checkbox"
+                    name="servicos"
+                    value="Banho e tosa"
+                    class="h-4 w-4 rounded accent-[var(--accent)] shrink-0 cursor-pointer"
+                  />
+                  <span class="font-medium">Banho e tosa</span>
+                </label>
+                
+                
+                <label for="wf-1-servicos-3"
+                       class="flex items-center gap-3 rounded-2xl border px-4 py-3 text-base cursor-pointer transition-[border-color,background-color] duration-150 has-[:checked]:border-[var(--accent)] has-[:checked]:bg-[var(--bg-secondary)]"
+                       style="background-color: var(--bg-primary); border-color: var(--border-subtle); color: var(--text-primary);">
+                  <input
+                    id="wf-1-servicos-3"
+                    type="checkbox"
+                    name="servicos"
+                    value="Hotelzinho"
+                    class="h-4 w-4 rounded accent-[var(--accent)] shrink-0 cursor-pointer"
+                  />
+                  <span class="font-medium">Hotelzinho</span>
+                </label>
+                
+                
+                <label for="wf-1-servicos-4"
+                       class="flex items-center gap-3 rounded-2xl border px-4 py-3 text-base cursor-pointer transition-[border-color,background-color] duration-150 has-[:checked]:border-[var(--accent)] has-[:checked]:bg-[var(--bg-secondary)]"
+                       style="background-color: var(--bg-primary); border-color: var(--border-subtle); color: var(--text-primary);">
+                  <input
+                    id="wf-1-servicos-4"
+                    type="checkbox"
+                    name="servicos"
+                    value="Pet shop"
+                    class="h-4 w-4 rounded accent-[var(--accent)] shrink-0 cursor-pointer"
+                  />
+                  <span class="font-medium">Pet shop</span>
+                </label>
+                
+              </div>
+            </fieldset>
             
           </div>
           
           
           <div class="space-y-2">
+            
             <label for="wf-2-nome_tutor" class="block text-sm font-semibold" style="color: var(--text-primary);">
               Nome do tutor <span style="color: var(--accent);">*</span>
             </label>
@@ -595,10 +637,12 @@
               style="background-color: var(--bg-primary); color: var(--text-primary); border: 1px solid var(--border-subtle);"
             />
             
+            
           </div>
           
           
           <div class="space-y-2">
+            
             <label for="wf-3-nome_pet" class="block text-sm font-semibold" style="color: var(--text-primary);">
               Nome do pet <span style="color: var(--accent);">*</span>
             </label>
@@ -615,6 +659,30 @@
               class="w-full rounded-2xl px-4 py-3.5 text-base transition-colors duration-150"
               style="background-color: var(--bg-primary); color: var(--text-primary); border: 1px solid var(--border-subtle);"
             />
+            
+            
+          </div>
+          
+          
+          <div class="space-y-2">
+            
+            <label for="wf-4-horario_preferencia" class="block text-sm font-semibold" style="color: var(--text-primary);">
+              Dia e horário de preferência
+            </label>
+
+            
+            <input
+              id="wf-4-horario_preferencia"
+              type="text"
+              name="horario_preferencia"
+              data-label="Dia e horário de preferência"
+              maxlength="160"
+              
+              placeholder="Ex.: Quarta às 14h ou sábado pela manhã"
+              class="w-full rounded-2xl px-4 py-3.5 text-base transition-colors duration-150"
+              style="background-color: var(--bg-primary); color: var(--text-primary); border: 1px solid var(--border-subtle);"
+            />
+            
             
           </div>
           
@@ -658,10 +726,28 @@
         errorEl.classList.add('hidden');
       }
 
-      const controls = form.querySelectorAll('input[data-label], select[data-label], textarea[data-label]');
+      const items = form.querySelectorAll('fieldset[data-checkbox-group="true"], input[data-label], select[data-label], textarea[data-label]');
       const lines = [messageIntro];
 
-      for (const el of controls) {
+      for (const el of items) {
+        if (el.tagName === 'FIELDSET') {
+          const label = el.getAttribute('data-label') || 'Opções';
+          const checked = Array.from(el.querySelectorAll('input[type="checkbox"]:checked')).map((c) => c.value.trim()).filter(Boolean);
+          if (el.getAttribute('data-required') === 'true' && checked.length === 0) {
+            if (errorEl) {
+              errorEl.textContent = 'Por favor, selecione pelo menos uma opção em "' + label + '".';
+              errorEl.classList.remove('hidden');
+            }
+            const firstBox = el.querySelector('input[type="checkbox"]');
+            if (firstBox) firstBox.focus();
+            return;
+          }
+          if (checked.length > 0) {
+            lines.push('• ' + label + ': ' + checked.join(', '));
+          }
+          continue;
+        }
+
         const label = el.getAttribute('data-label') || el.name;
         const val = (el.value || '').trim();
         if (el.hasAttribute('required') && !val) {
