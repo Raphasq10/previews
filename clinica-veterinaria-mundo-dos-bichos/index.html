@@ -160,7 +160,21 @@
 </script>
   <main>
     
-<section class="relative overflow-hidden bg-[#F7FAF9] pt-24 pb-12 sm:pt-28 lg:pt-0 lg:pb-0 lg:min-h-[660px] lg:flex lg:items-center">
+<section class="relative overflow-hidden bg-[#F7FAF9] min-h-[88svh] flex flex-col justify-end pt-[84vw] sm:pt-[60vw] pb-12 lg:pt-0 lg:pb-0 lg:min-h-[660px] lg:flex lg:flex-row lg:items-center">
+  
+  <!-- Full-bleed vertical photographic stage on mobile/tablet bleeding to y = 0 -->
+  <div class="lg:hidden absolute inset-0" aria-hidden="true">
+    <img
+      src="assets/hero-mundo-dos-bichos-mobile.jpg"
+      alt=""
+      class="h-full w-full object-cover object-top"
+    />
+    <div class="absolute inset-0"
+         style="background: linear-gradient(180deg, rgba(247, 250, 249, 0.25) 0%, rgba(247, 250, 249, 0) 12%, rgba(247, 250, 249, 0) 45%, rgba(247, 250, 249, 0.92) 56%, #F7FAF9 66%);">
+    </div>
+  </div>
+  
+
   
   <!-- Full-bleed photographic stage on desktop bleeding to y = 0 -->
   <div class="hidden lg:block absolute inset-0" aria-hidden="true">
@@ -177,12 +191,12 @@
 
   <div class="relative z-10 mx-auto w-full max-w-6xl px-5 sm:px-8 lg:py-32">
     <div class="max-w-xl lg:max-w-[540px]">
-      <h1 class="font-heading text-[2.5rem] sm:text-[3.5rem] lg:text-[4.1rem] font-semibold tracking-[-0.03em] leading-[1.03] mb-6"
+      <h1 class="font-heading text-[2.35rem] sm:text-[3.5rem] lg:text-[4.1rem] font-semibold tracking-[-0.03em] leading-[1.03] mb-5 sm:mb-6"
           style="color: var(--text-primary);">
         Cuidado veterinário acolhedor para o seu pet em Foz do Iguaçu
       </h1>
       
-      <p class="text-base sm:text-lg leading-relaxed max-w-[44ch] mb-9" style="color: var(--text-muted);">
+      <p class="text-base sm:text-lg leading-relaxed max-w-[44ch] mb-7 sm:mb-9" style="color: var(--text-muted);">
         Consulta veterinária, banho e tosa, hotelzinho e pet shop com atendimento organizado e agendamento rápido pelo WhatsApp.
       </p>
       
@@ -197,18 +211,6 @@
       </div>
     </div>
 
-    
-    <!-- Clean organic photo frame on mobile & tablet -->
-    <div class="mt-10 lg:hidden">
-      <div class="overflow-hidden rounded-[1.75rem] aspect-[4/3] shadow-[0_20px_50px_-24px_rgba(18,59,46,0.22)]"
-           style="background-color: var(--bg-secondary);">
-        <img
-          src="assets/hero-mundo-dos-bichos.jpg"
-          alt="Clínica Veterinária Mundo dos Bichos"
-          class="h-full w-full object-cover object-[76%_88%]"
-        />
-      </div>
-    </div>
     
   </div>
 </section>
