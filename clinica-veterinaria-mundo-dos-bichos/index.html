@@ -165,38 +165,38 @@
 </script>
   <main>
     
-<section class="relative overflow-hidden min-h-[88svh] flex flex-col justify-end pt-[84vw] sm:pt-[60vw] pb-12 lg:pt-0 lg:pb-0 lg:min-h-[660px] lg:flex lg:flex-row lg:items-center" style="background-color: var(--bg-primary);">
+<section class="relative overflow-hidden pb-12 md:pt-0 md:pb-0 md:min-h-[600px] lg:min-h-[660px] md:flex md:flex-row md:items-center" style="background-color: var(--bg-primary);">
   
-  <!-- Full-bleed vertical photographic stage on mobile/tablet bleeding to y = 0 -->
-  <div class="lg:hidden absolute inset-0" aria-hidden="true">
+  <!-- Mobile (< 768px): proportional top crop of vertical 9:16 hero showing 100% of pets cleanly above text -->
+  <div class="md:hidden relative w-full aspect-[1/1] max-h-[520px] overflow-hidden" aria-hidden="true">
     <img
       src="assets/hero-mundo-dos-bichos-mobile.jpg"
       alt=""
       class="h-full w-full object-cover object-top"
     />
-    <div class="absolute inset-0"
-         style="background: linear-gradient(180deg, rgba(248, 250, 252, 0.25) 0%, rgba(248, 250, 252, 0) 12%, rgba(248, 250, 252, 0) 45%, rgba(248, 250, 252, 0.92) 56%, #F8FAFC 66%);">
+    <div class="absolute inset-x-0 bottom-0 h-20"
+         style="background: linear-gradient(180deg, rgba(248, 250, 252, 0) 0%, #F8FAFC 100%);">
     </div>
   </div>
   
 
   
-  <!-- Full-bleed photographic stage on desktop bleeding to y = 0 -->
-  <div class="hidden lg:block absolute inset-0" aria-hidden="true">
+  <!-- Tablet & Desktop (768px+): full-bleed horizontal photographic stage bleeding to y = 0 -->
+  <div class="hidden md:block absolute inset-0" aria-hidden="true">
     <img
       src="assets/hero-mundo-dos-bichos.jpg"
       alt=""
-      class="h-full w-full object-cover object-[78%_100%]"
+      class="h-full w-full object-cover object-[82%_100%] lg:object-[78%_100%]"
     />
     <div class="absolute inset-0"
-         style="background: linear-gradient(90deg, #F8FAFC 0%, rgba(248, 250, 252, 0.94) 34%, rgba(248, 250, 252, 0.45) 48%, rgba(248, 250, 252, 0) 60%);">
+         style="background: linear-gradient(90deg, #F8FAFC 0%, rgba(248, 250, 252, 0.95) 36%, rgba(248, 250, 252, 0.5) 50%, rgba(248, 250, 252, 0) 64%);">
     </div>
   </div>
   
 
-  <div class="relative z-10 mx-auto w-full max-w-6xl px-5 sm:px-8 lg:py-32">
-    <div class="max-w-xl lg:max-w-[540px]">
-      <h1 class="font-heading text-[2.35rem] sm:text-[3.5rem] lg:text-[4.1rem] font-semibold tracking-[-0.03em] leading-[1.03] mb-5 sm:mb-6"
+  <div class="relative z-10 mx-auto w-full max-w-6xl px-5 sm:px-8 -mt-6 md:mt-0 md:py-28 lg:py-32">
+    <div class="max-w-md lg:max-w-[540px]">
+      <h1 class="font-heading text-[2.35rem] sm:text-[3.1rem] lg:text-[4.1rem] font-semibold tracking-[-0.03em] leading-[1.03] mb-5 sm:mb-6"
           style="color: var(--text-primary);">
         Cuidado veterinário acolhedor para o seu pet em Foz do Iguaçu
       </h1>
