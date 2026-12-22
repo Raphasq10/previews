@@ -31,17 +31,22 @@
 
   <style>
     :root {
-      --bg-primary: #F7FAF9;
-      --bg-secondary: #EDF4F2;
+      --bg-primary: #F8FAFC;
+      --bg-secondary: #F1F5F9;
       --surface: #FFFFFF;
-      --accent: #1B6B52;
-      --accent-hover: #14523E;
+      --accent: #2C395E;
+      --accent-hover: #1F2947;
       --accent-contrast: #FFFFFF;
-      --text-primary: #1C2A3E;
-      --text-muted: #4B5D70;
-      --border-subtle: #D8E5E0;
-      --editorial-deep: #123B2E;
-      --editorial-mist: #E3EFEA;
+      --text-primary: #2C395E;
+      --text-muted: #4E5D78;
+      --border-subtle: #DCE4EE;
+      --editorial-deep: #2C395E;
+      --editorial-mist: #EDF3FA;
+      --brand-navy: #2C395E;
+      --brand-lime: #88BD2A;
+      --brand-sky: #76C8F0;
+      --brand-magenta: #C54390;
+      --brand-gold: #FBC100;
       --ease-out-quart: cubic-bezier(0.22, 1, 0.36, 1);
     }
 
@@ -134,7 +139,7 @@
        
        class="inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-[15px] font-semibold transition-transform duration-200 hover:-translate-y-0.5 shrink-0"
        style="background-color: var(--accent); color: var(--accent-contrast);">
-      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+      <span style="color: var(--brand-lime);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg></span>
       <span>Agendar</span>
     </a>
   </div>
@@ -145,7 +150,7 @@
     if (!header) return;
     function syncHeader() {
       if (window.scrollY > 18) {
-        header.style.backgroundColor = 'rgba(247, 250, 249, 0.94)';
+        header.style.backgroundColor = 'rgba(248, 250, 252, 0.94)';
         header.style.backdropFilter = 'blur(12px)';
         header.style.borderColor = 'var(--border-subtle)';
       } else {
@@ -160,7 +165,7 @@
 </script>
   <main>
     
-<section class="relative overflow-hidden bg-[#F7FAF9] min-h-[88svh] flex flex-col justify-end pt-[84vw] sm:pt-[60vw] pb-12 lg:pt-0 lg:pb-0 lg:min-h-[660px] lg:flex lg:flex-row lg:items-center">
+<section class="relative overflow-hidden min-h-[88svh] flex flex-col justify-end pt-[84vw] sm:pt-[60vw] pb-12 lg:pt-0 lg:pb-0 lg:min-h-[660px] lg:flex lg:flex-row lg:items-center" style="background-color: var(--bg-primary);">
   
   <!-- Full-bleed vertical photographic stage on mobile/tablet bleeding to y = 0 -->
   <div class="lg:hidden absolute inset-0" aria-hidden="true">
@@ -170,7 +175,7 @@
       class="h-full w-full object-cover object-top"
     />
     <div class="absolute inset-0"
-         style="background: linear-gradient(180deg, rgba(247, 250, 249, 0.25) 0%, rgba(247, 250, 249, 0) 12%, rgba(247, 250, 249, 0) 45%, rgba(247, 250, 249, 0.92) 56%, #F7FAF9 66%);">
+         style="background: linear-gradient(180deg, rgba(248, 250, 252, 0.25) 0%, rgba(248, 250, 252, 0) 12%, rgba(248, 250, 252, 0) 45%, rgba(248, 250, 252, 0.92) 56%, #F8FAFC 66%);">
     </div>
   </div>
   
@@ -184,7 +189,7 @@
       class="h-full w-full object-cover object-[78%_100%]"
     />
     <div class="absolute inset-0"
-         style="background: linear-gradient(90deg, #F7FAF9 0%, rgba(247, 250, 249, 0.94) 34%, rgba(247, 250, 249, 0.45) 48%, rgba(247, 250, 249, 0) 60%);">
+         style="background: linear-gradient(90deg, #F8FAFC 0%, rgba(248, 250, 252, 0.94) 34%, rgba(248, 250, 252, 0.45) 48%, rgba(248, 250, 252, 0) 60%);">
     </div>
   </div>
   
@@ -205,7 +210,7 @@
            
            class="inline-flex items-center justify-center gap-2.5 rounded-full px-7 py-4 text-base font-semibold shadow-lg transition-transform duration-200 hover:-translate-y-0.5"
            style="background-color: var(--accent); color: var(--accent-contrast);">
-          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+          <span style="color: var(--brand-lime);"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg></span>
           <span>Agendar pelo WhatsApp</span>
         </a>
       </div>
@@ -263,17 +268,20 @@
       
     </div>
 
+    
     <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-12">
+      
       
       <article class="group flex flex-col">
         
-        <div class="overflow-hidden rounded-[1.75rem] aspect-[4/3] mb-5" style="background-color: var(--bg-secondary);">
+        <div class="relative overflow-hidden rounded-[1.75rem] aspect-[4/3] mb-5" style="background-color: var(--bg-secondary);">
           <img
             src="assets/servico-consulta.jpg"
             alt="Consulta veterinária"
             loading="lazy"
             class="h-full w-full object-cover object-[center_22%] transition-transform duration-300 ease-out group-hover:scale-[1.03]"
           />
+          <div class="absolute inset-x-0 bottom-0 h-1.5" style="background-color: #76C8F0;" aria-hidden="true"></div>
         </div>
         
         <div class="flex-1 flex flex-col justify-between">
@@ -296,15 +304,17 @@
         </div>
       </article>
       
+      
       <article class="group flex flex-col">
         
-        <div class="overflow-hidden rounded-[1.75rem] aspect-[4/3] mb-5" style="background-color: var(--bg-secondary);">
+        <div class="relative overflow-hidden rounded-[1.75rem] aspect-[4/3] mb-5" style="background-color: var(--bg-secondary);">
           <img
             src="assets/servico-banho-tosa.jpg"
             alt="Banho e tosa"
             loading="lazy"
             class="h-full w-full object-cover object-[center_22%] transition-transform duration-300 ease-out group-hover:scale-[1.03]"
           />
+          <div class="absolute inset-x-0 bottom-0 h-1.5" style="background-color: #C54390;" aria-hidden="true"></div>
         </div>
         
         <div class="flex-1 flex flex-col justify-between">
@@ -327,15 +337,17 @@
         </div>
       </article>
       
+      
       <article class="group flex flex-col">
         
-        <div class="overflow-hidden rounded-[1.75rem] aspect-[4/3] mb-5" style="background-color: var(--bg-secondary);">
+        <div class="relative overflow-hidden rounded-[1.75rem] aspect-[4/3] mb-5" style="background-color: var(--bg-secondary);">
           <img
             src="assets/servico-hotelzinho.jpg"
             alt="Hotelzinho"
             loading="lazy"
             class="h-full w-full object-cover object-[center_22%] transition-transform duration-300 ease-out group-hover:scale-[1.03]"
           />
+          <div class="absolute inset-x-0 bottom-0 h-1.5" style="background-color: #88BD2A;" aria-hidden="true"></div>
         </div>
         
         <div class="flex-1 flex flex-col justify-between">
@@ -358,15 +370,17 @@
         </div>
       </article>
       
+      
       <article class="group flex flex-col">
         
-        <div class="overflow-hidden rounded-[1.75rem] aspect-[4/3] mb-5" style="background-color: var(--bg-secondary);">
+        <div class="relative overflow-hidden rounded-[1.75rem] aspect-[4/3] mb-5" style="background-color: var(--bg-secondary);">
           <img
             src="assets/servico-pet-shop.jpg"
             alt="Pet shop"
             loading="lazy"
             class="h-full w-full object-cover object-[center_22%] transition-transform duration-300 ease-out group-hover:scale-[1.03]"
           />
+          <div class="absolute inset-x-0 bottom-0 h-1.5" style="background-color: #FBC100;" aria-hidden="true"></div>
         </div>
         
         <div class="flex-1 flex flex-col justify-between">
@@ -505,7 +519,7 @@
         <a href="https://wa.me/5545998428480?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20atendimento%20na%20Cl%C3%ADnica%20Veterin%C3%A1ria%20Mundo%20dos%20Bichos." target="_blank" rel="noopener noreferrer"
            class="inline-flex items-center justify-center gap-2.5 rounded-full px-7 py-3.5 text-base font-semibold transition-transform duration-200 hover:-translate-y-0.5"
            style="background-color: var(--accent); color: var(--accent-contrast);">
-          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+          <span style="color: var(--brand-lime);"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg></span>
           <span>Falar pelo WhatsApp</span>
         </a>
       </div>
@@ -696,7 +710,7 @@
             class="w-full flex items-center justify-center gap-2.5 py-4 px-6 rounded-full font-semibold text-base shadow-md transition-transform duration-200 hover:-translate-y-0.5 active:scale-[0.99] cursor-pointer"
             style="background-color: var(--accent); color: var(--accent-contrast);"
           >
-            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+            <span style="color: var(--brand-lime);"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg></span>
             <span>Enviar pelo WhatsApp</span>
           </button>
 
@@ -834,39 +848,49 @@
 
     
 <section id="contato" class="pb-20 sm:pb-24 px-5 sm:px-8">
-  <div class="mx-auto max-w-6xl rounded-[2.25rem] p-8 sm:p-14 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center"
-       style="background-color: var(--editorial-deep); color: #F7FAF9;">
-    <div class="lg:col-span-7">
-      <h2 class="font-heading text-3xl sm:text-[2.5rem] font-semibold tracking-[-0.025em] leading-[1.12] mb-4 text-white">
-        Pronto para cuidar do seu pet com tranquilidade?
-      </h2>
-      <p class="text-base leading-relaxed max-w-[52ch] mb-8 text-[#D3E5DE]">
-        Chame nossa equipe no WhatsApp para confirmar horários de consulta, banho e tosa, hotelzinho ou tirar dúvidas sobre o pet shop.
-      </p>
-      <a href="https://wa.me/5545998428480?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20atendimento%20na%20Cl%C3%ADnica%20Veterin%C3%A1ria%20Mundo%20dos%20Bichos." target="_blank" rel="noopener noreferrer"
-         class="inline-flex items-center gap-2.5 rounded-full px-7 py-4 text-base font-semibold transition-transform duration-200 hover:-translate-y-0.5"
-         style="background-color: #FFFFFF; color: var(--editorial-deep);">
-        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
-        <span>Agendar pelo WhatsApp</span>
-      </a>
+  <div class="mx-auto max-w-6xl overflow-hidden rounded-[2.25rem]"
+       style="background-color: var(--editorial-deep); color: #F8FAFC;">
+    <!-- Assinatura sutil das 4 cores vibrantes da marca -->
+    <div class="grid grid-cols-4 h-1.5 w-full" aria-hidden="true">
+      <span style="background-color: var(--brand-sky);"></span>
+      <span style="background-color: var(--brand-lime);"></span>
+      <span style="background-color: var(--brand-gold);"></span>
+      <span style="background-color: var(--brand-magenta);"></span>
     </div>
 
-    <div class="lg:col-span-5 lg:border-l lg:pl-10 space-y-4 text-sm text-[#D3E5DE]"
-         style="border-color: rgba(255, 255, 255, 0.16);">
-      <p class="text-base font-semibold text-white">Informações de atendimento</p>
-      
-      <div class="flex items-start gap-3">
-        <span class="mt-0.5 shrink-0 text-[#86D1B8]"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
-        <span>Foz do Iguaçu - PR</span>
+    <div class="p-8 sm:p-14 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7">
+        <h2 class="font-heading text-3xl sm:text-[2.5rem] font-semibold tracking-[-0.025em] leading-[1.12] mb-4 text-white">
+          Pronto para cuidar do seu pet com tranquilidade?
+        </h2>
+        <p class="text-base leading-relaxed max-w-[52ch] mb-8 text-[#D6DFEE]">
+          Chame nossa equipe no WhatsApp para confirmar horários de consulta, banho e tosa, hotelzinho ou tirar dúvidas sobre o pet shop.
+        </p>
+        <a href="https://wa.me/5545998428480?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20atendimento%20na%20Cl%C3%ADnica%20Veterin%C3%A1ria%20Mundo%20dos%20Bichos." target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2.5 rounded-full px-7 py-4 text-base font-semibold transition-transform duration-200 hover:-translate-y-0.5"
+           style="background-color: #FFFFFF; color: var(--editorial-deep);">
+          <span style="color: #5C8A16;"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg></span>
+          <span>Agendar pelo WhatsApp</span>
+        </a>
       </div>
-      
-      <div class="flex items-start gap-3">
-        <span class="mt-0.5 shrink-0 text-[#86D1B8]"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
-        <span>Segunda a sexta, 8h–12h e 13h30–18h; sábado, 8h–12h</span>
-      </div>
-      <div class="flex items-center gap-3">
-        <span class="shrink-0 text-[#86D1B8]"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
-        <span>(45) 99842-8480</span>
+
+      <div class="lg:col-span-5 lg:border-l lg:pl-10 space-y-4 text-sm text-[#D6DFEE]"
+           style="border-color: rgba(255, 255, 255, 0.16);">
+        <p class="text-base font-semibold text-white">Informações de atendimento</p>
+        
+        <div class="flex items-start gap-3">
+          <span class="mt-0.5 shrink-0" style="color: var(--brand-sky);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <span>Foz do Iguaçu - PR</span>
+        </div>
+        
+        <div class="flex items-start gap-3">
+          <span class="mt-0.5 shrink-0" style="color: var(--brand-gold);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+          <span>Segunda a sexta, 8h–12h e 13h30–18h; sábado, 8h–12h</span>
+        </div>
+        <div class="flex items-center gap-3">
+          <span class="shrink-0" style="color: var(--brand-lime);"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+          <span>(45) 99842-8480</span>
+        </div>
       </div>
     </div>
   </div>
@@ -896,7 +920,7 @@
        
        class="flex items-center justify-center gap-2.5 w-full py-3.5 px-5 rounded-full font-semibold shadow-2xl transition-transform duration-200 active:scale-[0.98]"
        style="background-color: var(--accent); color: var(--accent-contrast);">
-      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
+      <span style="color: #88BD2A;"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg></span>
       <span>Agendar pelo WhatsApp</span>
     </a>
   </div>
