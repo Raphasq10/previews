@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clínica Veterinária Mundo dos Bichos | Links Oficiais</title>
+  <meta name="description" content="Acesse WhatsApp, site oficial, Instagram e Facebook da Clínica Veterinária Mundo dos Bichos em Foz do Iguaçu - PR." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus%20Jakarta%20Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --bg-primary: #F8FAFC;
+      --bg-secondary: #F1F5F9;
+      --surface: #FFFFFF;
+      --accent: #2C395E;
+      --accent-hover: #1F2947;
+      --accent-contrast: #FFFFFF;
+      --text-primary: #2C395E;
+      --text-muted: #4E5D78;
+      --border-subtle: #DCE4EE;
+      --brand-sky: #76C8F0;
+      --brand-lime: #88BD2A;
+      --brand-gold: #FBC100;
+      --brand-magenta: #C54390;
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+      font-variant-numeric: tabular-nums;
+    }
+
+    h1, .font-heading {
+      font-family: "Fraunces", Georgia, serif;
+    }
+
+    .bio-link {
+      transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1), border-color 180ms ease, background-color 180ms ease;
+    }
+
+    .bio-link:hover {
+      transform: translateY(-2px);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .bio-link { transition: none; }
+      .bio-link:hover { transform: none; }
+    }
+  </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col justify-between">
+  <!-- Assinatura de topo nas 4 cores da marca -->
+  <div class="grid grid-cols-4 h-1.5 w-full" aria-hidden="true">
+    <span style="background-color: var(--brand-sky);"></span>
+    <span style="background-color: var(--brand-lime);"></span>
+    <span style="background-color: var(--brand-gold);"></span>
+    <span style="background-color: var(--brand-magenta);"></span>
+  </div>
+
+  <main class="w-full max-w-[460px] mx-auto px-5 py-10 sm:py-14 flex-1 flex flex-col justify-center">
+    <header class="text-center mb-8">
+      
+      <div class="mx-auto mb-5 flex h-24 w-24 items-center justify-center rounded-3xl border shadow-sm p-3"
+           style="background-color: var(--surface); border-color: var(--border-subtle);">
+        <img
+          src="../assets/logo-mundo-dos-bichos.png"
+          alt="Logo Clínica Veterinária Mundo dos Bichos"
+          class="h-full w-full object-contain"
+        />
+      </div>
+      
+
+      <h1 class="font-heading text-2xl sm:text-[1.75rem] font-semibold tracking-[-0.02em] leading-tight mb-2"
+          style="color: var(--text-primary);">
+        Clínica Veterinária Mundo dos Bichos
+      </h1>
+      <p class="text-sm leading-relaxed max-w-[36ch] mx-auto" style="color: var(--text-muted);">
+        Cuidado veterinário, banho e tosa, hotelzinho e pet shop em Foz do Iguaçu.
+      </p>
+    </header>
+
+    <nav class="space-y-3.5" aria-label="Links principais">
+      <!-- 1. WhatsApp Principal -->
+      <a href="https://wa.me/5545998428480?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20atendimento%20na%20Cl%C3%ADnica%20Veterin%C3%A1ria%20Mundo%20dos%20Bichos." target="_blank" rel="noopener noreferrer"
+         class="bio-link flex items-center justify-between gap-4 w-full rounded-2xl px-5 py-4 shadow-md"
+         style="background-color: var(--accent); color: var(--accent-contrast);">
+        <span class="flex items-center gap-3.5 min-w-0">
+          <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl"
+                style="background-color: rgba(255, 255, 255, 0.12); color: var(--brand-lime);">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+            </svg>
+          </span>
+          <span class="text-left min-w-0">
+            <span class="block text-base font-semibold leading-tight">Falar no WhatsApp</span>
+            <span class="block text-sm opacity-80 truncate">(45) 99842-8480</span>
+          </span>
+        </span>
+        <svg class="w-4 h-4 shrink-0 opacity-80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+        </svg>
+      </a>
+
+      <!-- 2. Site Completo -->
+      <a href="../"
+         class="bio-link flex items-center justify-between gap-4 w-full rounded-2xl border px-5 py-4"
+         style="background-color: var(--surface); border-color: var(--border-subtle); color: var(--text-primary);">
+        <span class="flex items-center gap-3.5 min-w-0">
+          <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl"
+                style="background-color: rgba(118, 200, 240, 0.16); color: var(--text-primary);">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+            </svg>
+          </span>
+          <span class="text-left min-w-0">
+            <span class="block text-base font-semibold leading-tight">Acessar nossa página</span>
+            <span class="block text-sm truncate" style="color: var(--text-muted);">Serviços, horários e agendamento</span>
+          </span>
+        </span>
+        <svg class="w-4 h-4 shrink-0" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+        </svg>
+      </a>
+
+      <!-- 3. Agendamento Rápido -->
+      
+      <a href="../#agendamento"
+         class="bio-link flex items-center justify-between gap-4 w-full rounded-2xl border px-5 py-4"
+         style="background-color: var(--surface); border-color: var(--border-subtle); color: var(--text-primary);">
+        <span class="flex items-center gap-3.5 min-w-0">
+          <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl"
+                style="background-color: rgba(251, 193, 0, 0.2); color: var(--text-primary);">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/>
+            </svg>
+          </span>
+          <span class="text-left min-w-0">
+            <span class="block text-base font-semibold leading-tight">Agendar consulta ou banho e tosa</span>
+            <span class="block text-sm truncate" style="color: var(--text-muted);">Escolha os serviços e o horário</span>
+          </span>
+        </span>
+        <svg class="w-4 h-4 shrink-0" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+        </svg>
+      </a>
+      
+
+      <!-- 4. Instagram -->
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"
+         class="bio-link flex items-center justify-between gap-4 w-full rounded-2xl border px-5 py-4"
+         style="background-color: var(--surface); border-color: var(--border-subtle); color: var(--text-primary);">
+        <span class="flex items-center gap-3.5 min-w-0">
+          <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl"
+                style="background-color: rgba(197, 67, 144, 0.14); color: var(--brand-magenta);">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
+            </svg>
+          </span>
+          <span class="text-left min-w-0">
+            <span class="block text-base font-semibold leading-tight">Instagram</span>
+            <span class="block text-sm truncate" style="color: var(--text-muted);">Novidades e dia a dia dos pets</span>
+          </span>
+        </span>
+        <svg class="w-4 h-4 shrink-0" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+        </svg>
+      </a>
+
+      <!-- 5. Facebook -->
+      <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"
+         class="bio-link flex items-center justify-between gap-4 w-full rounded-2xl border px-5 py-4"
+         style="background-color: var(--surface); border-color: var(--border-subtle); color: var(--text-primary);">
+        <span class="flex items-center gap-3.5 min-w-0">
+          <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl"
+                style="background-color: rgba(44, 57, 94, 0.1); color: var(--text-primary);">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+          </span>
+          <span class="text-left min-w-0">
+            <span class="block text-base font-semibold leading-tight">Facebook</span>
+            <span class="block text-sm truncate" style="color: var(--text-muted);">Acompanhe nossa página oficial</span>
+          </span>
+        </span>
+        <svg class="w-4 h-4 shrink-0" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+        </svg>
+      </a>
+
+      <!-- 6. Telefone direto -->
+      <a href="tel:+5545998428480"
+         class="bio-link flex items-center justify-between gap-4 w-full rounded-2xl border px-5 py-4"
+         style="background-color: var(--surface); border-color: var(--border-subtle); color: var(--text-primary);">
+        <span class="flex items-center gap-3.5 min-w-0">
+          <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl"
+                style="background-color: rgba(136, 189, 42, 0.16); color: var(--text-primary);">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+          </span>
+          <span class="text-left min-w-0">
+            <span class="block text-base font-semibold leading-tight">Ligar para a clínica</span>
+            <span class="block text-sm truncate" style="color: var(--text-muted);">(45) 99842-8480</span>
+          </span>
+        </span>
+        <svg class="w-4 h-4 shrink-0" style="color: var(--text-muted);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+        </svg>
+      </a>
+    </nav>
+
+    <!-- Informações reais de horário e cidade -->
+    <section class="mt-8 pt-6 border-t text-center text-sm space-y-1.5"
+             style="border-color: var(--border-subtle); color: var(--text-muted);">
+      <p class="font-medium" style="color: var(--text-primary);">Segunda a sexta, 8h–12h e 13h30–18h; sábado, 8h–12h</p>
+      <p>Foz do Iguaçu - PR</p>
+    </section>
+  </main>
+
+  <footer class="py-5 text-center text-sm" style="color: var(--text-muted);">
+    <p>Clínica Veterinária Mundo dos Bichos</p>
+  </footer>
+</body>
+</html>
